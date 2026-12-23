@@ -54,12 +54,13 @@ export class CityView {
     this.glowTex = texture(gl, ...this.glowSize, { internal: gl.RGBA32F, format: gl.RGBA, type: gl.FLOAT, data: this.glowData });
 
     // marken
-    const G = [], flat = (p, y, col, k) => { for (const t of earcut(p.flat())) G.push(p[t][0], y, -p[t][1], ...col, k); };
+    const G = [], flat = (p, y, col, k, holes = []) => { const at = [], all = [...p]; for (const h of holes) { at.push(all.length); all.push(...h); } for (const t of earcut(all.flat(), at)) G.push(all[t][0], y, -all[t][1], ...col, k); };
     const disc = (r, y, col, k, n = 160) => { for (let i = 0; i < n; i++) { const a = (i / n) * 6.28319, b = ((i + 1) / n) * 6.28319; G.push(0, y, 0, ...col, k, Math.cos(b) * r, y, Math.sin(b) * r, ...col, k, Math.cos(a) * r, y, Math.sin(a) * r, ...col, k); } };
     const R = this.rim + 34; disc(R, -0.5, [.075, .078, .086], 0);
     for (let i = 0; i < 720; i++) { const a = (i / 720) * 6.28319, b = ((i + 1) / 720) * 6.28319, q = [[a, R, -0.5], [b, R, -0.5], [b, R + 14, -62], [a, R, -0.5], [b, R + 14, -62], [a, R + 14, -62]]; for (const [t, r, y] of q) G.push(Math.cos(t) * r, y, Math.sin(t) * r, .1, .1, .1, 5); }
     const greens = [[.085, .115, .055], [.075, .10, .05], [.055, .085, .045], [.075, .13, .07]];
     city.green.forEach((g, i) => flat(g.p, 0.02 + i * 0.0006, greens[g.k], 2));
+    city.sea?.forEach((s) => flat(s.p, 0.14, [.025, .095, .14], 3, s.holes));
     city.water.forEach((p) => flat(p, 0.16, [.02, .05, .075], 3));
     city.squares.forEach((p) => flat(p, 0.2, [.21, .19, .175], 4));
     const ribbon = (p, w, y, col, k) => { for (let i = 1; i < p.length; i++) { const [ax, ay] = p[i - 1], [bx, by] = p[i], l = Math.hypot(bx - ax, by - ay); if (l < 0.1) continue; const nx = ((by - ay) / l) * w / 2, ny = (-(bx - ax) / l) * w / 2, ex = ((bx - ax) / l) * w * 0.25, ey = ((by - ay) / l) * w * 0.25; const q = [[ax + nx - ex, ay + ny - ey], [bx + nx + ex, by + ny + ey], [bx - nx + ex, by - ny + ey], [ax - nx - ex, ay - ny - ey]]; for (const t of [0, 1, 2, 0, 2, 3]) G.push(q[t][0], y, -q[t][1], ...col, k); } };

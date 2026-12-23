@@ -25,13 +25,15 @@ async function locate(q) {
   return { lat: +(near ?? hits[0]).lat, lon: +(near ?? hits[0]).lon, name: hits[0].name || q, full: hits[0].display_name };
 }
 
+// Den öppna kartservern är ofta full och ber om växande väntan mellan försöken
 async function overpass(q) {
   let last;
-  for (const url of MIRRORS) {
+  for (const wait of [0, 5, 15, 30]) for (const url of MIRRORS) {
+    if (wait && url === MIRRORS[0]) await new Promise((ok) => setTimeout(ok, wait * 1000));
     try {
       const res = await fetch(url, { method: 'POST', headers: { ...AGENT, 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ data: q }), signal: AbortSignal.timeout(120000) });
       if (!res.ok) throw new Error(`Overpass svarade ${res.status}`);
-      return await res.json();
+      const text = await res.text(); if (!text.startsWith('{')) throw new Error('servern är överbelastad, vänta någon minut och prova igen'); return JSON.parse(text);
     } catch (e) { last = e; }
   }
   throw new Error(`Kartdatan gick inte att hämta: ${last.message}`);

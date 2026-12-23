@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseHours } from '../src/city/hours.js';
 import { buildCity, area, inside } from '../src/city/build.js';
+import { sea } from '../src/city/sea.js';
 import { hoursOf, applyOps } from '../src/ai/ops.js';
 import { tidy } from '../src/ai/server.mjs';
 import { District } from '../src/city/district.js';
@@ -60,4 +61,15 @@ test('en inläst plats städas: orimligt kläms, okänt kastas, tunt underlag v�
   const t = tidy({ dossier: { summary: 'En plats.', facts, assets: null, gaps: ['a', 3] }, profile: { residents: 9e9, ages: { unga: 1, vuxna: 1, familjer: 1, seniorer: 1 }, workers: 'många', modules: { saga: { off: true, hack: 1 }, spöke: { off: true } } }, ideas: [{ title: 'Bra', why: '', ops: [{ op: 'add', kind: 'scen', near: 'saga' }] }, { title: 'Trasig', ops: [{ op: 'add', kind: 'rymdhamn' }] }] }, town);
   assert.equal(t.profile.residents, 80000); assert.equal(t.profile.workers, undefined); assert.deepEqual(t.profile.modules, { saga: { off: true } }); assert.equal(t.profile.ages.unga, 0.25); assert.equal(t.dossier.facts[0].kind, 'påstått'); assert.deepEqual(t.dossier.gaps, ['a']); assert.equal(t.ideas.length, 1);
   assert.throws(() => tidy({ dossier: { summary: 'x', facts: [] } }, town), /för tunt/);
+});
+
+test('kustlinjer blir hav, med land till vänster', () => {
+  const wet = (S, x, y) => S.some((s) => inside(s.p, x, y) && !s.holes.some((h) => inside(h, x, y)));
+  const coast = [[[-200, 0], [0, 0]], [[0, 0], [200, 0]]];                                        // två streck österut: land i norr, hav i söder
+  const S = sea(coast, 100); assert.equal(S.length, 1); assert.ok(wet(S, 0, -50)); assert.ok(!wet(S, 0, 50)); assert.ok(Math.abs(Math.abs(area(S[0].p)) - Math.PI * 5000) < 60);
+  const isle = [[-20, -60], [20, -60], [20, -30], [-20, -30], [-20, -60]];                         // en ö i havet
+  const T = sea([...coast, isle], 100); assert.ok(!wet(T, 0, -45)); assert.ok(wet(T, 0, -80)); assert.equal(T[0].holes.length, 1);
+  const U = sea([isle], 100); assert.ok(wet(U, 0, 50)); assert.ok(!wet(U, 0, -45));                // bara en ö: hav hela vägen runt
+  const sound = [[[-200, 20], [200, 20]], [[200, -20], [-200, -20]]], V = sea(sound, 100); assert.ok(wet(V, 0, 0)); assert.ok(!wet(V, 0, 50)); assert.ok(!wet(V, 0, -50));   // ett sund mellan två kuster
+  assert.deepEqual(sea([], 100), []); assert.deepEqual(sea([[[-50, 0], [50, 0]]], 100), []);        // inget hav av en lös ände
 });

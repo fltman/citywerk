@@ -2,6 +2,7 @@
 // Koordinater i meter från mitten, x österut och y norrut.
 import { kindOf } from './kinds.js';
 import { parseHours } from './hours.js';
+import { sea } from './sea.js';
 
 export function overpassQuery(lat, lon, r) {
   const a = `(around:${r},${lat},${lon})`;
@@ -14,6 +15,7 @@ export function overpassQuery(lat, lon, r) {
   node["highway"="bus_stop"]${a}; node["natural"="tree"]${a};
   way["natural"~"^(water|wood|scrub|grassland|heath|tree_row)$"]${a}; relation["natural"~"^(water|wood)$"]${a};
   way["landuse"~"^(grass|forest|meadow|allotments|recreation_ground|cemetery|village_green)$"]${a};
+  way["natural"="coastline"](around:${Math.round(r * 1.1)},${lat},${lon});
 );
 out body geom;`;
 }
@@ -226,10 +228,11 @@ export function buildCity(osm, { lat, lon, r, name, slug }) {
       if (Math.hypot(x, y) < r && inside(g.p, x, y) && clear(x, y)) trees.push([r1(x), r1(y)]);
     }
   }
+  const coast = sea(all.filter((e) => e.tags?.natural === 'coastline' && e.geometry).map((e) => e.geometry.filter(Boolean).map((q) => xy(q.lat, q.lon))), r);
   const benches = all.filter((e) => e.tags?.amenity === 'bench').map((e) => at(e)).filter((q) => q && Math.hypot(...q) < r);
 
   return {
     slug, name, lat, lon, r, built: new Date().toISOString().slice(0, 10), osmDate: osm.osm3s?.timestamp_osm_base ?? null, empty,
-    buildings: houses, nodes: kept, edges: keptEdges, roads, squares, modules: mods, green, water, rails, trees, benches,
+    buildings: houses, nodes: kept, edges: keptEdges, roads, squares, modules: mods, green, water, ...(coast.length ? { sea: coast } : {}), rails, trees, benches,
   };
 }
