@@ -625,7 +625,7 @@
  "gaps": [
   "Sökverktyget nådde sin resultatgräns efter första omgången. Sökningen är därför inte uttömd, och den om historia gav inga träffar alls.",
   "Belagd äldre historia saknas: stadens flytt till Kvarnholmen, ringmuren, domkyrkan och Stortorget.",
-  "Besökare per dag på Kvarnholmen och i Baronen saknas. Därför är visitors null.",
+  "Besökare per dag på Kvarnholmen och i Baronen saknas.",
   "Omsättning för Kvarnholmen saknas. Cityindex 2024 finns omnämnt men siffrorna hittades inte.",
   "Antal arbetande och studerande på Kvarnholmen saknas.",
   "Boende inom 850 meter och aktuell åldersfördelning saknas. Bara stadsdels- och valdistriktssiffror hittades.",
@@ -633,7 +633,7 @@
   "Tågresande på Kalmar C och färsk statistik per busshållplats saknas.",
   "Färdmedelsfördelning för besökare i centrum saknas.",
   "Totalt antal parkeringsplatser, beläggning och privata garagetaxor saknas.",
-  "Avstånd till Giraffen, Hansa City och Ikea hittades inte i källorna. Därför är km null.",
+  "Avstånd till Giraffen, Hansa City och Ikea hittades inte i källorna.",
   "Övriga stora fastighetsägare på Kvarnholmen är inte kartlagda.",
   "Vilka som flyttat in i Baronen efter januari 2025 och i Kappahls lokal är inte bekräftat.",
   "Källorna är lästa som sökutdrag, inte i sin helhet."

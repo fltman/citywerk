@@ -23,7 +23,7 @@ export class Pulse {
     s.addEventListener('pointerleave', () => tip(null));
   }
   draw() {
-    const { app, c } = this, d = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); this.dirty = true; }
+    const { app, c } = this, d = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight; if (!w || !h) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); this.dirty = true; }
     if (!this.back) this.back = document.createElement('canvas');
     const X = (t) => 12 + ((t - T0) / (T1 - T0)) * (w - 24), g = c.getContext('2d');
     if (this.dirty) {

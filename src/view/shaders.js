@@ -55,7 +55,7 @@ void main(){
   float snow=uSnow*(vk<.5?.55:vk<1.5?.25:vk<2.5?.9:vk<3.5?.12:.35); alb=mix(alb,vec3(.62,.66,.74),snow*step(r,uRim));
   alb*=1.-.45*uWet;
   vec3 col=lit(alb,n,w,ao); vec3 v=normalize(uEye-w);
-  if(vk>2.5&&vk<3.5){ vec3 q=normalize(vec3(sin(w.x*.35+uTime)*.06+sin(w.z*.6-uTime*1.3)*.05,1.,cos(w.z*.4+uTime*.8)*.06)); col+=uSkyCol*.5*pow(1.-max(dot(q,v),0.),3.)+uSunCol*pow(max(dot(reflect(-uSun,q),v),0.),120.)*1.5; }
+  if(vk>2.5&&vk<3.5){ vec2 e=w.xz, g=vec2(0.); float a=.035, f=.021; for(int i=0;i<6;i++){ float t=float(i)*2.4+.7; vec2 d=vec2(cos(t),sin(t)); g+=d*cos(dot(e,d)*f+uTime*(.5+float(i)*.23)+float(i)*1.7)*a; e+=g*22.; f*=1.83; a*=.86; } g*=mix(1.,.35,smoothstep(500.,1900.,length(uEye-w))); vec3 q=normalize(vec3(g.x,1.,g.y)); col+=uSkyCol*.5*pow(1.-max(dot(q,v),0.),3.)+uSunCol*pow(max(dot(reflect(-uSun,q),v),0.),120.)*1.5; }
   if(uWet>0.) col+=(uSkyCol*.35+uSunCol*.12)*uWet*pow(1.-max(dot(n,v),0.),4.);
   if(r>uRim&&vk<.5){ float sp=pow(max(dot(reflect(-uSun,n),v),0.),30.); col+=uSunCol*sp*.18+uSkyCol*.12*pow(1.-v.y,3.); }
   o=vec4(haze(col,w),1.);
