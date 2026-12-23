@@ -1,0 +1,503 @@
+{
+  "updated": "2026-12-23",
+  "mechanisms": [
+    {
+      "id": "gravity",
+      "name": "Dragningskraft",
+      "claim": "Ju längre bort en plats ligger och ju oftare man måste ta sig dit, desto färre kommer, och det avtar snabbt redan inom gångavstånd.",
+      "effect": {
+        "value": -0.094,
+        "unit": "per gångminut (exponentiell avklingning)",
+        "range": [-0.106, -0.093],
+        "what": "Hur snabbt andelen inköpsresor till fots faller med restiden: cirka 9 procent färre för varje extra minut. Spannet är samma mått för arbets- och restaurangresor, inte ett konfidensintervall. Minneapolis–St Paul, 145 inköpsresor."
+      },
+      "strength": "stark",
+      "caveat": "Lagen är stark, siffran är lokal. Per kilometer blir samma mått 2,1 i Minneapolis men 0,95 för äldre i Nederländerna (hälften av promenaderna till mataffären var längre än 729 m). I mobildata från flera världsstäder faller antalet besökare med kvadraten på avstånd gånger besöksfrekvens. Kalibrera alltid mot platsen.",
+      "design_hint": "Räkna först hur många som bor inom tio minuters gång och ge dem skäl att komma ofta, innan du jagar dem som bor långt bort.",
+      "sources": [
+        { "authors": "Schläpfer, Dong, O'Keeffe, Santi, Szell, Salat m.fl.", "year": 2021, "title": "The universal visitation law of human mobility (Nature; förhandsversionen läst)", "url": "https://arxiv.org/pdf/2002.06070", "read": "fulltext" },
+        { "authors": "Iacono, Krizek, El-Geneidy", "year": 2010, "title": "Measuring non-motorized accessibility: issues, alternatives, and execution", "url": "https://doi.org/10.1016/j.jtrangeo.2009.02.002", "read": "fulltext" },
+        { "authors": "Prins, Pierik, Etman, Sterkenburg, Kamphuis, van Lenthe", "year": 2014, "title": "How many walking and cycling trips made by elderly are beyond commonly used buffer sizes", "url": "https://repub.eur.nl/pub/73483/1-s2.0-S1353829214000240-main.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "linked-trips",
+      "name": "Kopplade ärenden",
+      "claim": "En mataffär ger grannarna fler besökare, men bara dem som ligger alldeles intill.",
+      "effect": {
+        "value": 31.6,
+        "unit": "procent",
+        "range": [7, 52],
+        "what": "Ökning av besök hos verksamheter inom cirka 160 meter när en ny mataffär öppnar (413 öppningar i USA 2018–2019). Spannet går från lågprisbutik till rikskedja. Längre bort än 160 meter syns ingen effekt."
+      },
+      "strength": "måttlig",
+      "caveat": "Amerikansk arbetsrapport som inte är fackgranskad. En brittisk studie pekar åt samma håll: en ny mataffär i eller intill centrum ökade benägenheten att koppla ärenden med drygt 7 procentenheter. Folk kopplar ändå ihop färre inköp än vad som vore restidsmässigt klokt.",
+      "design_hint": "Lägg det folk måste göra vägg i vägg med det de vill göra; hundra meter för långt bort räcker för att förlora effekten.",
+      "sources": [
+        { "authors": "Qian, Zhang, Zhang", "year": 2023, "title": "The Effects of Agglomeration on Customer Traffic & Commercial Real Estate Values: Evidence from Grocery Store Openings", "url": "https://aeaweb.org/conference/2023/program/paper/K28ykNAD", "read": "fulltext" },
+        { "authors": "Lambiri, Faggian, Wrigley", "year": 2017, "title": "Linked-trip effects of 'town-centre-first' era foodstore development", "url": "https://doi.org/10.1177/0265813515624684", "read": "abstract" },
+        { "authors": "Dellaert, Arentze, Bierlaire, Borgers, Timmermans", "year": 1998, "title": "Investigating consumers' tendency to combine multiple shopping purposes and destinations", "url": "https://doi.org/10.1177/002224379803500204", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "anchor-loss",
+      "name": "När ankaret försvinner",
+      "claim": "När ett varuhus stänger tappar centrum besökare direkt, men i de flesta städer kommer de tillbaka inom ungefär ett år.",
+      "effect": {
+        "value": -18,
+        "unit": "procent",
+        "range": [-18, -12],
+        "what": "Ändring av antalet besökare i innerstaden efter att ett varuhus stängt, jämfört med städer utan stängning. -12 är snittet för första året. Därefter nästan tillbaka på gamla nivån."
+      },
+      "strength": "måttlig",
+      "caveat": "Siffran kommer från ett konferensabstract. Tappet blir mer varaktigt i städer med fattigare eller äldre befolkning. Smittan mellan butiker är mycket lokal: i USA växte sysselsättningen i kvarteret 4 procentenheter långsammare per år när en verksamhet lades ned i stället för att rekonstrueras. I Sverige försvann den uppmätta effekten av externa köpcentrum när man räknade bort småstädernas långsiktiga nedgång.",
+      "design_hint": "Det första året avgör: ha en tillfällig användning och en ny målpunkt klar innan skyltfönstren släcks, särskilt där befolkningen är äldre.",
+      "sources": [
+        { "authors": "Maier", "year": 2025, "title": "Store Disappearance and Inner-City Visitor Frequencies (EMAC)", "url": "https://proceedings.emac-online.org/pdfs/A2025-124570.pdf", "read": "abstract" },
+        { "authors": "Bernstein, Colonnelli, Giroud, Iverson", "year": 2019, "title": "Bankruptcy Spillovers", "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/25643/Bankruptcy_Spillovers.pdf", "read": "fulltext" },
+        { "authors": "Benmelech, Bergman, Milanez, Mukharlyamov", "year": 2018, "title": "The Agglomeration of Bankruptcy", "url": "https://doi.org/10.1093/rfs/hhy114", "read": "abstract" },
+        { "authors": "Daunfeldt, Mihaescu, Rudholm", "year": 2021, "title": "The Decline of Small Cities (17 svenska externa köpcentrum)", "url": "https://handelnsforskningsinstitut.se/wp-content/uploads/2020/08/thedeclineofsmallcities200824wp-1.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "third-place",
+      "name": "Tredje platsen",
+      "claim": "Bibliotek och kaféer ger folk skäl att komma utan att handla, och en del av dem stannar kvar i centrum efteråt.",
+      "effect": {
+        "value": 36,
+        "unit": "procent",
+        "range": [36, 38],
+        "what": "Andel av resorna vidare från huvudbiblioteket i Washington DC, utom hemresor, som stannade i centrum (2023). Källan skriver 36, dess egna antal ger 38. Beskriver ett flöde, inte en effekt av biblioteket."
+      },
+      "strength": "svag",
+      "caveat": "Ett enda bibliotek, mobildata, publicerat av en biblioteksorganisation. Starkare men mer indirekt: upprustade bibliotek i USA fick 5–15 procent fler besök. Områden som fick sitt första Starbucks fick 9–23 procent fler nya företag per år, men andra kaféer gav bara små och kortlivade effekter. I sex brittiska städer spenderade den som kom utan att handla bara 12 pund.",
+      "design_hint": "Biblioteket drar fötter, inte plånböcker: lägg det så att vägen ut går förbi kafé, mat och bänkar.",
+      "sources": [
+        { "authors": "Urban Libraries Council", "year": 2024, "title": "How Library Visits Create Daytime Foot Traffic and Promote Economic Vitality in Downtowns (årtalet osäkert, data från 2023)", "url": "https://www.urbanlibraries.org/blog/how-library-visits-create-daytime-foot-traffic-and-promote-economic-vitality-in-downtowns-a-case-study", "read": "fulltext" },
+        { "authors": "Gilpin, Karger, Nencka", "year": 2024, "title": "The Returns to Public Library Investment", "url": "https://doi.org/10.1257/pol.20210300", "read": "abstract" },
+        { "authors": "Choi, Guzman, Small", "year": 2024, "title": "Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés", "url": "https://ideas.repec.org/p/nbr/nberwo/32604.html", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "dwell",
+      "name": "Stanna kvar",
+      "claim": "Den som äter eller fikar stannar mer än dubbelt så länge i centrum och spenderar nästan dubbelt så mycket.",
+      "effect": {
+        "value": 88,
+        "unit": "minuter",
+        "range": null,
+        "what": "Skillnad i besökets längd mellan dem som åt eller drack något (142 min, 74,63 pund) och dem som inte gjorde det (54 min, 41,16 pund). Sex brittiska stadskärnor, enkät. Källan ger inget osäkerhetsspann."
+      },
+      "strength": "svag",
+      "caveat": "Samband, inte orsak: den som planerat en lång dag fikar också. Den ofta citerade siffran 1 procent längre vistelse = 1,3 procent mer försäljning kommer från en leverantörs mätning av ett enda brittiskt centrum 2007. I Sydney gick antalet som stannade över fem minuter från 5 till 23 per dag när flyttbara bänkar ställdes ut, men platsen var liten och utan kontroll.",
+      "design_hint": "Sittplatser och ett kafé är de billigaste rattarna för längre besök; börja där folk redan går förbi.",
+      "sources": [
+        { "authors": "Hart, Stachow, Rafiq, Laing", "year": 2014, "title": "The Customer Experience of Town Centres", "url": "https://reshare.ukdataservice.ac.uk/851334/26/ESRC%20Town%20Centre%20Customer%20Experience%202014.pdf", "read": "fulltext" },
+        { "authors": "Path Intelligence", "year": 2007, "title": "Time is Money", "url": "https://fliphtml5.com/olpx/fgfr", "read": "sekundärkälla" },
+        { "authors": "MIT och UNSW för delstaten New South Wales", "year": 2024, "title": "Benchmark NSW", "url": "https://benchmark-nsw.mit.edu/data/report.pdf", "read": "fulltext" },
+        { "authors": "Whyte", "year": 1980, "title": "The Social Life of Small Urban Spaces", "url": "https://posgradsoc.ufc.br/wp-content/uploads/2023/05/whyte-urban-spaces.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "social-proof",
+      "name": "Folk drar folk",
+      "claim": "Folk gör en plats mer omtyckt, men trångt utrymme gör den sämre, och effekten på köp är nära noll.",
+      "effect": {
+        "value": 0.16,
+        "unit": "korrelation (r)",
+        "range": [0.06, 0.16],
+        "what": "Sambandet mellan hur mycket folk man upplever och hur man bedömer butiken (0,16). Nedre värdet är sambandet med faktiskt beteende och är inte statistiskt säkerställt. Metaanalys, 73 urval, över 19 000 kunder."
+      },
+      "strength": "måttlig",
+      "caveat": "Gäller mest butiker, inte gator. Upplevd trängsel i själva rummet sänker nöjdheten (r = -0,23), ännu mer i köpcentrum och handelsstråk (-0,42). Ingen källa ger en tröskel i personer per kvadratmeter. På gatan följer fler blicken ju större gruppen är, men effekten mattas av och någon tipping point syns inte.",
+      "design_hint": "Samla få människor på liten yta i stället för att sprida ut dem, men håll gångstråket fritt så att det känns livligt och inte trångt.",
+      "sources": [
+        { "authors": "Blut, Iyer", "year": 2020, "title": "Consequences of Perceived Crowding: A Meta-Analytical Perspective", "url": "https://publications.aston.ac.uk/id/eprint/40930/1/Crowding_MS_80_Full_paper.pdf", "read": "fulltext" },
+        { "authors": "Gallup, Hale, Sumpter, Garnier, Kacelnik, Krebs, Couzin", "year": 2012, "title": "Visual attention and the acquisition of information in human crowds", "url": "https://doi.org/10.1073/pnas.1116141109", "read": "abstract" },
+        { "authors": "Milgram, Bickman, Berkowitz", "year": 1969, "title": "Note on the drawing power of crowds of different size", "url": "https://doi.org/10.1037/h0028070", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "evening-safety",
+      "name": "Mörker och trygghet",
+      "claim": "Mörker i sig håller folk hemma, och på belysta stråk är tappet mycket mindre än på obelysta.",
+      "effect": {
+        "value": 1.62,
+        "unit": "oddskvot",
+        "range": [1.5, 3.62],
+        "what": "Gående i dagsljus jämfört med mörker vid samma klockslag, mätt när klockan ställs om (Arlington, USA). Spannet är inte ett konfidensintervall: 1,50 gäller belysta stråk och 3,62 obelysta, mätt över hela året med en annan metod."
+      },
+      "strength": "måttlig",
+      "caveat": "Räknat på gång- och cykelvägar i en amerikansk stad, inte på torg. Bättre belysning minskar brotten med 14 procent i en metaanalys av 17 studier, men de studier som bara mätte nattbrott visar nästan ingenting (-3 procent, ej säkerställt). Ljuset verkar alltså även genom att visa att någon bryr sig. Antal människor som behövs för att gatan ska kännas trygg har jag inte hittat belagt.",
+      "design_hint": "Lys upp vägen hem och hållplatsen före torget; det är promenaden dit som avgör om kvällen blir av.",
+      "sources": [
+        { "authors": "Uttley, Fotios", "year": 2017, "title": "Using the daylight savings clock change to show ambient light conditions significantly influence active travel", "url": "https://doi.org/10.1016/j.jenvp.2017.06.003", "read": "abstract" },
+        { "authors": "Fotios, Uttley, Fox", "year": 2017, "title": "A whole-year approach showing that ambient light level influences walking and cycling", "url": "https://eprints.whiterose.ac.uk/124505/8/1477153517738306.pdf", "read": "fulltext" },
+        { "authors": "Welsh, Farrington, Douglas", "year": 2022, "title": "The impact and policy relevance of street lighting for crime prevention", "url": "https://doi.org/10.1111/1745-9133.12585", "read": "abstract" },
+        { "authors": "Brottsförebyggande rådet", "year": 2021, "title": "Effectiveness of street lighting in preventing crime in public places", "url": "https://bra.se/english/publications/archive/2021-12-21-effectiveness-of-street-lighting-in-preventing-crime-in-public-places", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "parking",
+      "name": "Parkering",
+      "claim": "Avgiften påverkar var och när folk parkerar, men handlare överskattar kraftigt hur många kunder som kommer med bil.",
+      "effect": {
+        "value": -0.4,
+        "unit": "priselasticitet",
+        "range": null,
+        "what": "Ändring i beläggning när priset på gatuparkering ändras: 10 procent dyrare ger i snitt 4 procent lägre beläggning (San Francisco, över 5 000 prisändringar). Varierar mycket mellan platser och tider; abstractet ger inget spann."
+      },
+      "strength": "måttlig",
+      "caveat": "Gäller parkering i en storstad, inte besök i centrum. På två handelsgator i Berlin trodde handlarna att 22 procent kom med bil, det rätta var 7. I 80 nederländska handelsområden gick högre avgifter ihop med högre omsättning, men det är ett samband. Bilberoende småorter är sämre undersökta. 85 procents beläggning är en tumregel, inte ett mätresultat.",
+      "design_hint": "Fråga kunderna hur de kom innan du bygger platser, och styr priset så att det alltid finns en ledig plats.",
+      "sources": [
+        { "authors": "Pierce, Shoup", "year": 2013, "title": "Getting the Prices Right: An Evaluation of Pricing Parking by Demand in San Francisco", "url": "https://doi.org/10.1080/01944363.2013.787307", "read": "abstract" },
+        { "authors": "von Schneidemesser, Betzien", "year": 2021, "title": "Local Business Perception vs. Mobility Behavior of Shoppers: A Survey from Berlin", "url": "https://findingspress.org/article/24497.pdf", "read": "fulltext" },
+        { "authors": "Mingardo, van Meerkerk", "year": 2012, "title": "Is parking supply related to turnover of shopping areas? The case of the Netherlands", "url": "https://doi.org/10.1016/j.jretconser.2011.12.001", "read": "abstract" },
+        { "authors": "Volker, Handy", "year": 2021, "title": "Economic impacts on local businesses of investments in bicycle and pedestrian infrastructure: a review of the evidence", "url": "https://doi.org/10.1080/01441647.2021.1912849", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "opening-hours",
+      "name": "Öppettider",
+      "claim": "Gemensamt kvällsöppet kan ge fler besökare, men försöken är små och går inte att skilja från evenemangen runt dem.",
+      "effect": {
+        "value": 22,
+        "unit": "procent",
+        "range": [13, 107],
+        "what": "Fler besökare hos de småföretag som var med i kvällsförsöket i Walthamstow, London. 13 är Vauxhall kl. 18–24 och 107 är Bromley kl. 18–21, andra platser och mått. Försökens egna utvärderingar."
+      },
+      "strength": "svag",
+      "caveat": "Ingen kontrollgrupp, och kvällarna bar även på evenemang. Bättre belagt men trubbigare: när söndagsöppet släpptes fritt i Europa ökade sysselsättningen i berörda branscher 7–9 procent, medan bara matinköpen ökade säkert. Ingen svensk studie av samordnade öppettider hittad.",
+      "design_hint": "Samordna en kväll i veckan där alla har öppet, i stället för att var och en håller öppet lite längre för sig.",
+      "sources": [
+        { "authors": "Greater London Authority", "year": 2020, "title": "Night Time Enterprise Zones: Walthamstow Pilot Project", "url": "https://www.walthamforest.gov.uk/sites/default/files/2022-04/Walthamstow%20NTEZ%20Final%20for%20publication.pdf", "read": "fulltext" },
+        { "authors": "Greater London Authority", "year": 2024, "title": "Night Time Enterprise Zones Evaluation: Full Report", "url": "https://www.london.gov.uk/sites/default/files/2024-02/240228_NTEZ-Full-Report.pdf", "read": "fulltext" },
+        { "authors": "Genakos, Danchev", "year": 2015, "title": "Evaluating the Impact of Sunday Trading Deregulation", "url": "https://cep.lse.ac.uk/pubs/download/dp1336.pdf", "read": "fulltext" },
+        { "authors": "Neutens, Schwanen, Witlox, De Maeyer", "year": 2010, "title": "Evaluating the Temporal Organization of Public Service Provision Using Space-Time Accessibility Analysis", "url": "https://doi.org/10.2747/0272-3638.31.8.1039", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "events",
+      "name": "Evenemang",
+      "claim": "Evenemang ger några procent fler besökare medan de pågår, men en del av dem tas från grannorten.",
+      "effect": {
+        "value": 4.4,
+        "unit": "procent",
+        "range": [4.4, 5.9],
+        "what": "Fler besökare i handelsområdet under evenemanget. 4,4 är snittet för 65 städer, 5,9 kommer från en andra studie av två städer. Nettoeffekten i den större studien är bara 1,3 procent och grannområdet tappar 4,5."
+      },
+      "strength": "måttlig",
+      "caveat": "Båda studierna har delvis samma författare. Handelsevenemang ger mer (9,8 respektive 22,2 procent), liksom evenemang ute på gatan (8,3). Långa evenemang tappar kraft. Besökarna kommer inte oftare efteråt.",
+      "design_hint": "Gör många korta evenemang utomhus som är knutna till butikerna, och räkna inte med att de skapar en vana av sig själva.",
+      "sources": [
+        { "authors": "Schwarz, Maier", "year": 2025, "title": "Against the Demise of the High Street: The Positive Net Effect of Events on Retail Area Visits (EMAC)", "url": "https://proceedings.emac-online.org/pdfs/A2025-126129.pdf", "read": "abstract" },
+        { "authors": "Schwarz, Maier", "year": 2026, "title": "The effect of events on retail area visits (Journal of Retailing)", "url": "https://doi.org/10.1016/j.jretai.2026.06.001", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "loyalty-goal-gradient",
+      "name": "Målgradienten",
+      "claim": "Ju närmare belöningen man är, desto snabbare kommer man tillbaka, och ett litet försprång räcker för att sätta fart.",
+      "effect": {
+        "value": -20,
+        "unit": "procent",
+        "range": null,
+        "what": "Kortare tid mellan köpen från början till slutet av ett stämpelkort med tio kaffe (0,7 dagar). Kort med två förtryckta stämplar blev fulla på 12,7 dagar mot 15,6, trots lika många köp kvar."
+      },
+      "strength": "måttlig",
+      "caveat": "Ett kafé på ett amerikanskt campus. Farten nollställs när belöningen är uttagen. Ett försök med biltvättskort gav 34 mot 19 procent fulla kort (läst i andra hand). Ingen oberoende upprepning hittad, och ett gemensamt kort för ett helt centrum är inte prövat i forskningen.",
+      "design_hint": "Prova ett gemensamt stämpelkort där de två första stämplarna är gratis och nästa måste tas hos en annan verksamhet.",
+      "sources": [
+        { "authors": "Kivetz, Urminsky, Zheng", "year": 2006, "title": "The Goal-Gradient Hypothesis Resurrected", "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf", "read": "fulltext" },
+        { "authors": "Nunes, Drèze", "year": 2006, "title": "The Endowed Progress Effect", "url": "https://doi.org/10.1086/500480", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "habit",
+      "name": "Vana",
+      "claim": "En ny vana tar ungefär två månader att sätta sig, och folk är lättast att påverka när vardagen ändå bryts.",
+      "effect": {
+        "value": 66,
+        "unit": "dagar",
+        "range": [18, 254],
+        "what": "Mediantid tills ett nytt dagligt beteende går av sig självt. Spannet är skillnaden mellan personer. 96 frivilliga, hälsobeteenden."
+      },
+      "strength": "måttlig",
+      "caveat": "Gäller dagliga vanor som att dricka vatten, inte centrumbesök. Bara 39 personer följde kurvan väl. En översikt från 2024 ger medianer på 59–66 dagar men bedömer de flesta studierna som osäkra. När en strejk i Londons tunnelbana tvingade pendlare att byta väg behöll omkring 5 procent den nya.",
+      "design_hint": "Rikta erbjudandet till nyinflyttade de första tre månaderna och håll i det i minst två månader, inte en helg.",
+      "sources": [
+        { "authors": "Lally, van Jaarsveld, Potts, Wardle", "year": 2010, "title": "How are habits formed: Modelling habit formation in the real world", "url": "https://doi.org/10.1002/ejsp.674", "read": "abstract" },
+        { "authors": "Singh, Murphy, Maher, Smith", "year": 2024, "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants", "url": "https://doi.org/10.3390/healthcare12232488", "read": "abstract" },
+        { "authors": "Verplanken, Roy", "year": 2016, "title": "Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment", "url": "https://doi.org/10.1016/j.jenvp.2015.11.008", "read": "abstract" },
+        { "authors": "Larcom, Rauch, Willems", "year": 2017, "title": "The Benefits of Forced Experimentation: Striking Evidence from the London Underground Network", "url": "https://doi.org/10.1093/qje/qjx020", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "pop-up-meanwhile",
+      "name": "Tillfälliga verksamheter",
+      "claim": "Tillfälliga verksamheter kan fylla tomma lokaler, men ingen har visat hur mycket de ger grannarna eller hur länge det håller.",
+      "effect": null,
+      "strength": "svag",
+      "caveat": "Ingen siffra: jag hittade ingen studie med jämförelsegrupp av vad pop-up gör med besök eller vakanser. Det mest kända exemplet, Renew Newcastle i Australien, uppger 60–90 procent lägre vakans, men utan kontroll. Knight Frank skriver att få tillfälliga hyresgäster blir permanenta och att effekten på vakanser har överdrivits. Indirekt stöd: på nederländska handelsgator går 10 procent fler förbipasserande ihop med 0,3 procentenheter lägre vakans.",
+      "design_hint": "Se det tillfälliga som ett test: ge månader i stället för veckor, mät grannarnas besök och bestäm i förväg vad som krävs för att få stanna.",
+      "sources": [
+        { "authors": "Carnegie UK Trust", "year": 2016, "title": "Turnaround Towns, Case Study 6: Newcastle, New South Wales", "url": "https://d1ssu070pg2v9i.cloudfront.net/pex/carnegie_uk_trust/2016/11/Turnaround-Towns-Case-Study-6-Newcastle-New-South-Wales.pdf", "read": "fulltext" },
+        { "authors": "Knight Frank", "year": 2022, "title": "Pop-up shops: driving retail's ESG agenda?", "url": "https://www.knightfrank.co.uk/research/article/2022/8/popup-shops-driving-retails-esg-agenda", "read": "fulltext" },
+        { "authors": "Koster, Pasidis, van Ommeren", "year": 2019, "title": "Shopping externalities and retail concentration: Evidence from Dutch shopping streets", "url": "https://doi.org/10.1016/j.jue.2019.103194", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "name": "Näthandel",
+      "claim": "Nätet tar olika mycket av olika branscher: hälften av hemelektroniken men nästan ingen mat.",
+      "effect": {
+        "value": 15,
+        "unit": "procent",
+        "range": [4, 51],
+        "what": "Näthandelns andel av svensk detaljhandel 2025. Spannet går från dagligvaror (4) till hemelektronik (51); kläder och skor 32, apotek 26, sport 20, möbler 15, bygg 13."
+      },
+      "strength": "måttlig",
+      "caveat": "Branschstatistik, och måtten skiljer sig mellan PostNord och Svensk Handel. Andelen säger inte vad nätet orsakar i ett visst centrum. I USA sjönk försäljningen i närliggande butiker 4 procent när e-handelslager byggdes, medan restauranger fick fler jobb. Kunder som började handla mat på nätet gjorde 7 procent färre matresor men fler kafébesök.",
+      "design_hint": "Fyll centrum med det som inte går att skicka i paket: mat, vård, möten, reparation och rörelse.",
+      "sources": [
+        { "authors": "PostNord, HUI Research", "year": 2025, "title": "E-barometern Annual Report 2025", "url": "https://www.postnord.com/siteassets/PDF/E-barometern_AR_2025_ENG.pdf", "read": "fulltext" },
+        { "authors": "Chava, Oettl, Singh, Zeng", "year": 2023, "title": "Creative Destruction? Impact of E-Commerce on the Retail Sector", "url": "https://doi.org/10.1287/mnsc.2023.4795", "read": "abstract" },
+        { "authors": "Relihan", "year": 2022, "title": "Is online retail killing coffee shops?", "url": "https://cep.lse.ac.uk/pubs/download/dp1836.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "greening",
+      "name": "Grönska",
+      "claim": "Folk säger att de skulle betala mer och stanna längre på handelsgator med träd, men ingen har visat att de gör det.",
+      "effect": {
+        "value": 9,
+        "unit": "procent",
+        "range": [9, 12],
+        "what": "Hur mycket mer personer uppger att de skulle betala för samma vara på en gata med träd. 9 gäller mindre städer, 12 stora. Enkäter med bilder i USA."
+      },
+      "strength": "svag",
+      "caveat": "Påhittade köp, samma forskargrupp bakom siffrorna och ingen upprepning med riktiga kassadata. Använd inte som försäljningseffekt. I brittiska stadskärnor besökte 53 procent en park under samma resa.",
+      "design_hint": "Plantera för skugga, lä och skäl att sitta ner, och räkna eventuell försäljning som en bonus du själv får mäta.",
+      "sources": [
+        { "authors": "Wolf", "year": 2003, "title": "Public Response to the Urban Forest in Inner-City Business Districts", "url": "https://auf.isa-arbor.com/content/isa/29/3/117.full.pdf", "read": "fulltext" },
+        { "authors": "Wolf", "year": 2005, "title": "Business District Streetscapes, Trees, and Consumer Response", "url": "https://doi.org/10.1093/jof/103.8.396", "read": "abstract" },
+        { "authors": "Hart, Stachow, Rafiq, Laing", "year": 2014, "title": "The Customer Experience of Town Centres", "url": "https://reshare.ukdataservice.ac.uk/851334/26/ESRC%20Town%20Centre%20Customer%20Experience%202014.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Väder",
+      "claim": "Regn, snömodd och halka håller folk inne mer än kyla.",
+      "effect": {
+        "value": 14,
+        "unit": "procent per 5 °C",
+        "range": null,
+        "what": "Fler gående när temperaturen stiger fem grader (nio städer, bland dem Uleåborg, 6 255 observationer). Från snö till torrt väglag: 23 procent fler. Abstractet ger inget osäkerhetsspann."
+      },
+      "strength": "måttlig",
+      "caveat": "Mäter alla som går, inte centrumbesökare. Nederbörd hade störst effekt men abstractet anger ingen siffra. I en enkät i Skandinavien och Kanada var modd, is, regn och mörker de stora hindren, medan sol och snö lockade ut.",
+      "design_hint": "Sanda, sopa och bygg tak över de sista hundra metrarna; det ger mer än värmelampor.",
+      "sources": [
+        { "authors": "de Montigny, Ling, Zacharias", "year": 2012, "title": "The Effects of Weather on Walking Rates in Nine Cities", "url": "https://doi.org/10.1177/0013916511409033", "read": "abstract" },
+        { "authors": "Larsson, Chapman", "year": 2020, "title": "Perceived impact of meteorological conditions on the use of public space in winter settlements", "url": "https://link.springer.com/content/pdf/10.1007/s00484-019-01852-5.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "variety",
+      "name": "Blandning",
+      "claim": "Handelsområden med fler sorters verksamheter är värda mer, men varje ny sort ger bara lite.",
+      "effect": {
+        "value": 0.66,
+        "unit": "procent",
+        "range": [0.36, 0.89],
+        "what": "Högre butikshyra när områdets blandning ökar med en enhet (ungefär en ny jämnstor bransch; snittet är 22). Nederländska handelsgator 1996–2011. Spannet är olika modeller i samma studie."
+      },
+      "strength": "måttlig",
+      "caveat": "Hyra är ett mått på attraktion, inte besök, och sambandet kan gå åt andra hållet. I sex italienska städer förklarar täthet, blandning och småkvarter 77 procent av skillnaderna i mobilaktivitet, men då är kontorstäthet den tyngsta delen. I Sverige syns nyttan av butiksutbud i städer men inte på landsbygden.",
+      "design_hint": "Välj nästa hyresgäst efter vilket behov och vilken tid på dygnet som saknas, inte efter vem som betalar mest.",
+      "sources": [
+        { "authors": "Zhang, van Duijn, van der Vlist", "year": 2020, "title": "Tenant Mix and Retail Rents in High Street Shopping Districts", "url": "https://link.springer.com/content/pdf/10.1007/s11146-020-09768-3.pdf", "read": "fulltext" },
+        { "authors": "De Nadai, Staiano, Larcher, Sebe, Quercia, Lepri", "year": 2016, "title": "The Death and Life of Great Italian Cities: A Mobile Phone Data Perspective", "url": "https://arxiv.org/pdf/1603.04012", "read": "fulltext" },
+        { "authors": "Öner", "year": 2017, "title": "Retail city: the relationship between place attractiveness and accessibility to shops", "url": "https://doi.org/10.1080/17421772.2017.1265663", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "time-geography",
+      "name": "Tidsgeografi",
+      "claim": "Folk har ungefär en timme om dagen att resa på, så centrum måste passa in i den tid som redan finns.",
+      "effect": {
+        "value": 54,
+        "unit": "minuter per person och dag",
+        "range": [54, 80],
+        "what": "Genomsnittlig restid i Sverige 2024, lika för kvinnor och män. Övre delen av spannet är en internationell översikt som anger 70 minuter plus minus 10."
+      },
+      "strength": "omstridd",
+      "caveat": "Snittet är stabilt för hela befolkningar men varierar mycket mellan personer, och forskarna är oense om varför det är så och om det alls är en budget. Hägerstrands grundtext är inte läst i original. Använd det som rimlighetskontroll, inte som lag.",
+      "design_hint": "Lägg tjänsterna längs vägen mellan jobb, förskola och hem och håll öppet när folk faktiskt passerar.",
+      "sources": [
+        { "authors": "Trafikanalys", "year": 2025, "title": "Resvanor i Sverige 2024", "url": "https://prod.trafa.se/globalassets/statistik/resvanor/2025/resvanor-i-sverige-2024.pdf", "read": "fulltext" },
+        { "authors": "Ahmed, Stopher", "year": 2014, "title": "Seventy Minutes Plus or Minus 10: A Review of Travel Time Budget Studies", "url": "https://doi.org/10.1080/01441647.2014.946460", "read": "abstract" },
+        { "authors": "Marchetti", "year": 1994, "title": "Anthropological invariants in travel behavior", "url": "https://pure.iiasa.ac.at/id/eprint/4071/1/RR-95-04.pdf", "read": "fulltext" }
+      ]
+    },
+    {
+      "id": "active-frontage",
+      "name": "Levande bottenvåningar",
+      "claim": "Framför fasader med många dörrar och öppna fönster stannar folk oftare än framför slutna.",
+      "effect": {
+        "value": 7,
+        "unit": "gånger fler",
+        "range": null,
+        "what": "Antal stopp och andra aktiviteter framför öppna fasader jämfört med slutna, observationer på gator i Köpenhamn. Källan ger inget osäkerhetsspann."
+      },
+      "strength": "svag",
+      "caveat": "Eget tillägg. Observation utan kontroll: öppna fasader ligger ofta där det redan är mycket folk. De spridda siffrorna 13 procent långsammare gång och 75 procent vända huvuden kunde jag inte bekräfta.",
+      "design_hint": "Öppna fler smala dörrar i den döda väggen, gärna tio per hundra meter, innan du bygger nytt.",
+      "sources": [
+        { "authors": "Gehl, Johansen Kaefer, Reigstad", "year": 2006, "title": "Close encounters with buildings (återgiven i The City at Eye Level)", "url": "https://thecityateyelevel.com/stories/close-encounters-with-buildings/", "read": "sekundärkälla" }
+      ]
+    },
+    {
+      "id": "soundscape",
+      "name": "Ljud",
+      "claim": "Musik på en plats får inte fler att stanna, men den som stannar blir kvar längre.",
+      "effect": {
+        "value": 73,
+        "unit": "sekunder",
+        "range": [51, 73],
+        "what": "Längre stopp med klassisk musik (198 s) än utan musik (125 s). Jazz gav 51 sekunder, vilket inte är säkerställt. Hur många som stannade påverkades inte alls (p = 0,97)."
+      },
+      "strength": "svag",
+      "caveat": "Eget tillägg, inte prövat i centrumförnyelse. En studie på en plats, och musiken förklarar bara cirka 2 procent av skillnaderna i hur länge folk stannar. En kinesisk studie visar att musik drar samman folk mot ljudkällan.",
+      "design_hint": "Använd ljud där folk redan sitter för att förlänga stunden, inte som lockrop vid entrén.",
+      "sources": [
+        { "authors": "Aletta, Lepore, Kostara-Konstantinou, Kang, Astolfi", "year": 2016, "title": "An Experimental Study on the Influence of Soundscapes on People's Behaviour in an Open Public Space", "url": "https://eprints.whiterose.ac.uk/108742/1/applsci-06-00276.pdf", "read": "fulltext" },
+        { "authors": "Meng, Zhao, Kang", "year": 2018, "title": "Influence of Music on the Behaviors of Crowd in Urban Open Public Spaces", "url": "https://doi.org/10.3389/fpsyg.2018.00596", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "fresh-start",
+      "name": "Nystart",
+      "claim": "Folk tar tag i goda föresatser när något nytt börjar: en måndag, en ny månad eller en ny termin.",
+      "effect": {
+        "value": 33.4,
+        "unit": "procent",
+        "range": [11.6, 47.1],
+        "what": "Större chans att gå till gymmet i början av en ny vecka. Spannet går från nytt år (11,6) till ny termin (47,1); ny månad 14,4 och efter lov 24,3. Studenter vid ett amerikanskt universitet."
+      },
+      "strength": "svag",
+      "caveat": "Eget tillägg, inte prövat i ett centrum. Gäller sådant man vill bli bättre på, som träning, inte shopping. Samma forskare bakom de studier jag läst och ingen oberoende upprepning hittad.",
+      "design_hint": "Lansera kurser, motion och nya vanor i centrum vid terminsstart, inte mitt i en månad.",
+      "sources": [
+        { "authors": "Dai, Milkman, Riis", "year": 2014, "title": "The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior", "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf", "read": "fulltext" },
+        { "authors": "Dai, Milkman, Riis", "year": 2015, "title": "Put Your Imperfections Behind You: Temporal Landmarks Spur Goal Initiation When They Signal New Beginnings", "url": "https://doi.org/10.1177/0956797615605818", "read": "abstract" }
+      ]
+    },
+    {
+      "id": "daytime-population",
+      "name": "Hemmajobbarna",
+      "claim": "Distansarbetet har flyttat luncher från kontorskvarteren till bostadsområdena, och flytten har hållit i sig.",
+      "effect": {
+        "value": 16.8,
+        "unit": "procentenheter",
+        "range": [11.3, 16.8],
+        "what": "Hur mycket bättre restaurangernas försäljning gått i de mest bostadstäta områdena än i de mest kontorstäta, 2023–2024. 11,3 är forskarnas tidigare version för tiden efter pandemin. Svenska momsuppgifter."
+      },
+      "strength": "måttlig",
+      "caveat": "Eget tillägg. Forskarnas siffror är preliminära och den senaste har jag läst i pressen. Jämför ytterligheter, så en vanlig förort får mindre. Att centrum tappar till ytterområden syns i 118 storstäder i världen, tydligast där många jobbar hemma.",
+      "design_hint": "Behandla hemmajobbarna som en ny lunchpublik: bord med eluttag, dagens rätt och ärenden på samma promenad.",
+      "sources": [
+        { "authors": "Gill, Hensvik, Nordström Skans", "year": 2023, "title": "Work from Home, Eat near Home? (presentation; senare NBER w33581)", "url": "https://conference.nber.org/conf_papers/f193029.slides.pdf", "read": "fulltext" },
+        { "authors": "EFN", "year": 2025, "title": "Distansarbetet ökar klyftorna mellan Stockholms stadsdelar (årtalet osäkert)", "url": "https://efn.se/distansarbetet-okar-klyftorna-mellan-stockholms-stadsdelar", "read": "sekundärkälla" },
+        { "authors": "Ramani, Alcedo, Bloom", "year": 2024, "title": "How working from home reshapes cities", "url": "https://doi.org/10.1073/pnas.2408930121", "read": "abstract" }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "place": "Filipstad, Ludvika, Orsa, Rättvik och Torsby, Sverige",
+      "what": "Frivillig samverkan mellan fastighetsägare, handlare och kommun (svensk BID-modell) från 2015.",
+      "result": "Företagens intäkter ökade 11,7 procent och produktiviteten 7,6 jämfört med liknande orter. Effekten var störst år ett och två (12–14 procent), halverades år tre och var borta år fyra. Ingen effekt på fastighetsvärden.",
+      "strength": "måttlig",
+      "source": { "title": "Daunfeldt, Mihaescu, Rudholm: Effects of business improvement districts on firm performance, place attractiveness, and urban safety (HFI WP 24)", "url": "https://handelnsforskningsinstitut.se/wp-content/uploads/2021/10/titlepagehfiwp24sammanfogad.pdf" }
+    },
+    {
+      "place": "Altrincham, England",
+      "what": "Den nedgångna saluhallen blev mathall med långbord, samtidigt som gator och resecentrum rustades upp.",
+      "result": "Tomma butiker från över 30 procent (2010) till 7,9 (december 2017). Marknaden drar över 7 000 besökare i veckan. Kommunens siffror, och flera satsningar på en gång gör att hallens del inte går att skilja ut.",
+      "strength": "svag",
+      "source": { "title": "LocalGov: From ghost town to go-to town", "url": "https://www.localgov.co.uk/From-ghost-town-to-go-to-town/45320" }
+    },
+    {
+      "place": "Takamatsu Marugamemachi, Japan",
+      "what": "Markägarna behöll marken men hyrde ut den till ett gemensamt bolag som styr hela gatans blandning, med bostäder och vårdcentral ovanpå butikerna.",
+      "result": "Från 28 000 gående per dag (1995) ner till 9 500 och upp till 25 000. Inga tomma lokaler bland 157 butiker, och boende från 5 till omkring 1 000. Skrivet av en person som själv deltog; ingen kontroll.",
+      "strength": "svag",
+      "source": { "title": "Nippon.com: Bringing Life Back to Cities: Revitalizing a Takamatsu Shopping District", "url": "https://www.nippon.com/en/in-depth/d00466/bringing-life-back-to-cities-revitalizing-a-takamatsu-shopping-district.html" }
+    },
+    {
+      "place": "Toyama, Japan",
+      "what": "Kompakt stad kring spårvagn: ny linje genom centrum, tätare turer och bostadsstöd till den som bor nära spåret.",
+      "result": "Resandet vände från -3,2 till +4 procent per år. Andelen som bor längs linjerna gick från 28 procent (2005) till 39 (2019), och markpriserna från fall till svag ökning. Ingen jämförelseort, och rapporten säger inget säkert om butikerna.",
+      "strength": "svag",
+      "source": { "title": "Världsbanken: Toyama City Compact City Development", "url": "https://documents1.worldbank.org/curated/en/113011604996380368/pdf/Toyama-City-Compact-City-Development.pdf" }
+    },
+    {
+      "place": "Mechelen, Belgien",
+      "what": "Upprustade gator och torg, nära samarbete med handlarnas förening, aktiv jakt på nya butiker och uppföljning av tomma lokaler.",
+      "result": "9,9 procent tomma lokaler i kärnan (64 av 648) mot 15,2 i Flandern, januari 2022. Nivån är belagd men inte vilken åtgärd som gav den.",
+      "strength": "svag",
+      "source": { "title": "Made in Mechelen: Mechelse winkelkern scoort goed op vlak van leegstand", "url": "https://www.made-in.be/mechelen/mechelse-winkelkern-scoort-goed-op-vlak-van-leegstand/" }
+    },
+    {
+      "place": "Roeselare, Belgien",
+      "what": "Ofta lyft som förebild: kunskapscentrum med bibliotek mitt i handeln, korttidsparkering med sensorer och flyttstöd till butiker (enligt äldre pressartiklar).",
+      "result": "Blandat. 10,6 procent tomma lokaler 2025, bättre än Kortrijk (13,4) men så högt att staden tog fram en ny plan 2026. Jag hittade ingen startsiffra som visar att modellen vände utvecklingen.",
+      "strength": "svag",
+      "source": { "title": "VRT NWS: Roeselare wil leegstand aanpakken", "url": "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-wil-leegstand-aanpakken-en-stelt-plannen-nieuw-winkels/" }
+    },
+    {
+      "place": "Preston, England",
+      "what": "Sjukhus, högskola och kommun flyttade sina inköp till lokala företag (Community Wealth Building).",
+      "result": "Livsnöjdheten 9 procent och medianlönen 11 procent högre än väntat, och färre antidepressiva läkemedel. Sysselsättningen ändrades inte säkert. Inga belägg hittade för fler besökare eller färre tomma butiker.",
+      "strength": "måttlig",
+      "source": { "title": "Rose m.fl. 2023, The Lancet Public Health", "url": "https://doi.org/10.1016/S2468-2667(23)00059-2" }
+    },
+    {
+      "place": "Portas Pilots, tolv engelska orter",
+      "what": "Misslyckande: staten gav tolv orter 1,2 miljoner pund och en tv-känd rådgivare för att rädda huvudgatan.",
+      "result": "Efter ett år hade 10 av 12 orter färre uthyrda lokaler: omkring 700 stängde och färre än 600 öppnade. Sju av orterna hade ändå färre tomma butiker. Bara 12 procent av pengarna hade använts.",
+      "strength": "svag",
+      "source": { "title": "Pinsent Masons: Majority of Portas Pilots see increase in empty stores, shows research", "url": "https://www.pinsentmasons.com/out-law/news/majority-of-portas-pilots-see-increase-in-empty-stores-shows-research" }
+    },
+    {
+      "place": "Newcastle, Australien",
+      "what": "Renew Newcastle lånade tomma lokaler av ägarna åt konstnärer och småföretag, med 30 dagars uppsägning.",
+      "result": "236 projekt och 80 lokaler i bruk igen. Organisationen uppger 60–90 procent lägre vakans, utan kontroll. Enligt andra källor finns mer än hälften av projekten inte kvar, och organisationen lades ned 2019.",
+      "strength": "svag",
+      "source": { "title": "Carnegie UK Trust: Turnaround Towns, Case Study 6", "url": "https://d1ssu070pg2v9i.cloudfront.net/pex/carnegie_uk_trust/2016/11/Turnaround-Towns-Case-Study-6-Newcastle-New-South-Wales.pdf" }
+    },
+    {
+      "place": "Bromley, London",
+      "what": "Biblioteket höll kvällsöppet med program och lokala nystartade företag, som del av en nattekonomizon.",
+      "result": "2 979 besökare på biblioteket och 40 procent fler i centrum kl. 18–21 än veckan före. Mäter enstaka kvällar mot en vanlig vecka, i projektets egen utvärdering. Inget om varaktig effekt.",
+      "strength": "svag",
+      "source": { "title": "Greater London Authority: Night Time Enterprise Zones Evaluation, Full Report", "url": "https://www.london.gov.uk/sites/default/files/2024-02/240228_NTEZ-Full-Report.pdf" }
+    },
+    {
+      "place": "Osaka Midosuji, Japan",
+      "what": "En paradgata stängdes tillfälligt för biltrafik för att prova innan man byggde om.",
+      "result": "Försäljningen ökade säkert både på gatan och på sidogatorna medan försöket pågick, enligt kortdata och mobildata. Abstractet anger inga procent, och effekten på längre sikt är inte mätt.",
+      "strength": "måttlig",
+      "source": { "title": "Yoshimura, Yamaoka, Santi 2025: Quantifying tactical urbanism (Cities)", "url": "https://doi.org/10.1016/j.cities.2025.105803" }
+    },
+    {
+      "place": "Stockton-on-Tees, England",
+      "what": "Kommunen ansåg att centrum hade för många butiker, rev köpcentrumet Castlegate, samlade handeln i ett annat och byggde en park mot floden (rivningen enligt kommunen och ITV, läst i sökträffar).",
+      "result": "För tidigt att säga. Parken öppnade i juni 2026 och kostade 23 miljoner pund. Jag hittade inga mätningar efter öppningen, bara kommunens förhoppningar.",
+      "strength": "svag",
+      "source": { "title": "Specification Online: Transformation complete at £23m waterfront urban park", "url": "https://specificationonline.co.uk/articles/2026-06-16/transformation-complete-at-23m-waterfront-urban-park" }
+    }
+  ]
+}

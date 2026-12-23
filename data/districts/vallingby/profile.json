@@ -1,0 +1,123 @@
+{
+ "residents": 12500,
+ "ages": {
+  "unga": 0.12,
+  "vuxna": 0.44,
+  "familjer": 0.26,
+  "seniorer": 0.18
+ },
+ "workers": 2438,
+ "outside": 52000,
+ "arrive": {
+  "station": 0.4,
+  "buss": 0.2,
+  "bil": 0.4
+ },
+ "visitors": 19200,
+ "stops": 2.3,
+ "core": 330,
+ "fee": 0,
+ "commute": 0.55,
+ "modules": {
+  "vallingby-sim-och-idrott": {
+   "off": true,
+   "drag": 3.4
+  },
+  "solursgaraget": {
+   "cap": 630
+  },
+  "parkering": {
+   "cap": 724,
+   "name": "Åregaraget"
+  },
+  "vallingby": {
+   "name": "Tunnelbanan vid torget"
+  },
+  "vallingby-2": {
+   "name": "Tunnelbanan, nordvästra uppgången"
+  },
+  "vallingby-3": {
+   "name": "Bussarna"
+  }
+ },
+ "why": {
+  "residents": {
+   "kind": "härlett",
+   "text": "Vällingby (8 640) plus de delar av Råcksta och Grimsta som ligger inom 850 meter, skattat från husens yta.",
+   "facts": [
+    "befolkning-vallingby",
+    "befolkning-gangavstand"
+   ]
+  },
+  "ages": {
+   "kind": "härlett",
+   "text": "0–19 år är 22,7 % och 66 år eller äldre 16,3 %. Hur vuxna delas mellan familjer och övriga är en skattning.",
+   "facts": [
+    "andel-66-plus"
+   ]
+  },
+  "workers": {
+   "kind": "uppmätt",
+   "text": "Arbetande i stadsdelen 2024.",
+   "facts": [
+    "dagbefolkning-vallingby"
+   ]
+  },
+  "outside": {
+   "kind": "härlett",
+   "text": "Övriga boende i Hässelby-Vällingby. 1957 bodde omkring 80 % av kunderna inom 4 km.",
+   "facts": [
+    "befolkning-stadsdelsomrade",
+    "andel-inom-4-km-1957"
+   ]
+  },
+  "arrive": {
+   "kind": "antaget",
+   "text": "Färdsätt för dem som inte går. Den enda lokala mätningen är från 1957: 36 % till fots, 30 % bil, 27 % tunnelbana.",
+   "facts": [
+    "fardsatt-gang-1957",
+    "pastigande-tbana-2022"
+   ]
+  },
+  "visitors": {
+   "kind": "påstått",
+   "text": "Ägaren uppger över 7 miljoner besök om året, alltså 19 200 om dagen. Mätmetoden är okänd.",
+   "facts": [
+    "besok-per-ar",
+    "besok-per-dag"
+   ]
+  },
+  "stops": {
+   "kind": "antaget",
+   "text": "1957 gjorde varje kund två till tre ärenden per besök. Ingen färsk siffra finns.",
+   "facts": [
+    "besoksfrekvens-nara-1957"
+   ]
+  },
+  "fee": {
+   "kind": "uppmätt",
+   "text": "Tre timmar fri parkering i garagen, så ett vanligt besök kostar ingenting.",
+   "facts": [
+    "fri-parkering"
+   ]
+  },
+  "modules": {
+   "kind": "uppmätt",
+   "text": "Sim- och idrottshallen är stängd för ombyggnad och står därför urkopplad. Garagen har de platser som Trivector räknade 2021.",
+   "facts": [
+    "besok-simhall",
+    "besok-idrottshallar",
+    "p-besoksplatser-garage"
+   ]
+  },
+  "spend": {
+   "kind": "härlett",
+   "text": "Köpen är nedskalade så att en dag landar nära 3,5 mnkr: 145 kr per besök 2015, uppräknat till dagens priser.",
+   "facts": [
+    "omsattning-per-besok",
+    "omsattning-centrum"
+   ]
+  }
+ },
+ "spend": 0.62
+}

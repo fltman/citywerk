@@ -1,0 +1,166 @@
+[
+ {
+  "title": "Regnrummet i Baronen",
+  "why": "Kunder har sagt att de väljer Hansa City när det regnar, och Baronen har haft tomma lokaler efter bland andra Elgiganten. En fixarverkstad och ett vardagsrum under tak ger Kvarnholmen ett eget regnalternativ och skickar folk vidare mot Storgatan.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "verkstad-i1r5b",
+     "kind": "verkstad",
+     "name": "Regnverkstan",
+     "x": -109,
+     "y": -447,
+     "node": 5331,
+     "house": 0,
+     "hours": [
+      [
+       11,
+       20
+      ],
+      [
+       11,
+       20
+      ],
+      [
+       11,
+       20
+      ],
+      [
+       11,
+       20
+      ]
+     ]
+    },
+    {
+     "id": "vardagsrum-i1r8c",
+     "kind": "vardagsrum",
+     "name": "Regnrummet",
+     "x": -82,
+     "y": -452,
+     "node": 5333,
+     "house": 0,
+     "hours": [
+      [
+       10,
+       21
+      ],
+      [
+       10,
+       21
+      ],
+      [
+       10,
+       21
+      ],
+      [
+       10,
+       21
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-i1r9d",
+     "a": "coop-baronen-kalmar",
+     "ap": "ut",
+     "b": "verkstad-i1r5b",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-i1r9e",
+     "a": "vardagsrum-i1r8c",
+     "ap": "ut",
+     "b": "akademibokhandeln",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Kajen till domkyrkan efter 18",
+  "why": "Universitetet ligger vid vattnet och domkyrkan mitt på Kvarnholmen, och parkeringsavgiften upphör klockan 18. Ett ljusstråk över Skeppsbrovallen leder studenter från kajen in till en kvällsscen vid domkyrkan, i linje med översiktsplanens mål om liv fler timmar av dygnet.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "ljusrum-i1rbg",
+     "kind": "ljusrum",
+     "name": "Kajljuset",
+     "x": -80,
+     "y": -332,
+     "node": 4992,
+     "house": -1,
+     "hours": [
+      [
+       17,
+       23
+      ],
+      [
+       17,
+       23
+      ],
+      [
+       17,
+       23
+      ],
+      [
+       17,
+       23
+      ]
+     ]
+    },
+    {
+     "id": "scen-i1rch",
+     "kind": "scen",
+     "name": "Scenen vid domkyrkan",
+     "x": -43,
+     "y": -40,
+     "node": 2186,
+     "house": -1,
+     "hours": [
+      [
+       18,
+       22
+      ],
+      [
+       18,
+       22
+      ],
+      [
+       18,
+       22
+      ],
+      [
+       18,
+       22
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-i1rci",
+     "a": "universitetskajen-2",
+     "ap": "ut",
+     "b": "ljusrum-i1rbg",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-i1rdj",
+     "a": "ljusrum-i1rbg",
+     "ap": "ut",
+     "b": "scen-i1rch",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ }
+]

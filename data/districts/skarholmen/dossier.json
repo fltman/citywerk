@@ -1,0 +1,589 @@
+{
+ "slug": "skarholmen",
+ "name": "Skärholmen",
+ "subtitle": "Bilålderns storcentrum från 1968: färre reser hit med buss och tunnelbana, handeln byter skepnad och kvällarna upplevs som otrygga",
+ "updated": "2026-12-23",
+ "summary": "Skärholmens centrum (SKHLM) är ett regionalt köpcentrum vid tunnelbanan och E4, invigt 1968. Grosvenor äger det sedan 2015 och uppger över 180 butiker, restauranger och verksamheter. Både Ica och Coop har stängt, men Willys öppnade i maj 2025 och Åhléns har kommit tillbaka. Antalet påstigande vid bytespunkten föll från 18 800 till 14 258 per vardagsdygn mellan 2017 och 2024. Avstängningen av Skärholmsgången vid polishuset har enligt handlare där kostat dem många kunder. Garaget har 3 300 platser och tre timmars fri parkering, men får inte användas efter kl. 23. Måsholmstorget och Vårbergsvägen ska byggas om till stadsmiljö, men planen saknar tidsplan för samråd.",
+ "facts": [
+  {
+   "id": "bef-sdo-2024",
+   "topic": "befolkning",
+   "label": "Invånare i Skärholmens stadsdelsområde",
+   "value": 38112,
+   "unit": "personer",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "Folkbokförda 31 december 2024. Gäller hela stadsdelsområdet, även Bredäng, Sätra och Vårberg.",
+   "source": {
+    "title": "Socioekonomiskt faktablad: folkmängd och utländsk bakgrund 2024",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/folkmangd-och-utlandsk-bakgrund-2024.pdf"
+   }
+  },
+  {
+   "id": "bef-sdo-2023",
+   "topic": "befolkning",
+   "label": "Invånare i stadsdelsområdet ett år tidigare",
+   "value": 37463,
+   "unit": "personer",
+   "year": 2023,
+   "kind": "uppmätt",
+   "note": "Befolkning 2023-12-31. Ökningen till 2024 är 649 personer, cirka 1,7 procent.",
+   "source": {
+    "title": "Basområdeslistan 2024",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/befolkning/basomradeslistan-2024.pdf"
+   }
+  },
+  {
+   "id": "bef-stadsdel-16-79",
+   "topic": "befolkning",
+   "label": "Invånare 16–79 år i stadsdelen Skärholmen",
+   "value": 6873,
+   "unit": "personer",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "Populationen bakom trygghetsmätningen, som riktar sig till 16–79 år. Barn och de äldsta ingår inte.",
+   "source": {
+    "title": "Teknisk rapport för Stockholms stads trygghetsmätning 2026",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/undersokningar/trygghetsmatningen/teknisk-rapport---trygghetsmatning-2026.pdf"
+   }
+  },
+  {
+   "id": "bef-stadsdel-total",
+   "topic": "befolkning",
+   "label": "Uppskattat antal invånare i stadsdelen, alla åldrar",
+   "value": 8900,
+   "unit": "personer",
+   "year": 2026,
+   "kind": "härlett",
+   "note": "6 873 delat med 0,771, som är andelen 16–79 år i hela stadsdelsområdet 2024 enligt stadens faktablad. Förutsätter att stadsdelen har samma ålderfördelning.",
+   "source": {
+    "title": "Teknisk rapport för Stockholms stads trygghetsmätning 2026",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/undersokningar/trygghetsmatningen/teknisk-rapport---trygghetsmatning-2026.pdf"
+   }
+  },
+  {
+   "id": "andel-65plus",
+   "topic": "befolkning",
+   "label": "Andel 65 år och äldre i stadsdelsområdet",
+   "value": 14.3,
+   "unit": "procent",
+   "year": 2024,
+   "kind": "härlett",
+   "note": "(3 967 + 1 202 + 277) av 38 112.",
+   "source": {
+    "title": "Socioekonomiskt faktablad: folkmängd och utländsk bakgrund 2024",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/folkmangd-och-utlandsk-bakgrund-2024.pdf"
+   }
+  },
+  {
+   "id": "resande-bytespunkt-2024",
+   "topic": "resande",
+   "label": "Påstigande vid bytespunkten, buss och tunnelbana",
+   "value": 14258,
+   "unit": "påstigande per vardagsdygn",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "Femte största bytespunkten i de regionala stadskärnorna. Den som byter räknas vid varje påstigning.",
+   "source": {
+    "title": "Lägesbild för den regionala stadskärnan Kungens kurva Skärholmen",
+    "url": "https://www.regionstockholm.se/4a5c14/contentassets/bb3e39ecd0134c349d20151f36179fc4/lagesbild-regional-stadskarna-kungens-kurva-skarholmen-2017-2024.pdf"
+   }
+  },
+  {
+   "id": "resande-bytespunkt-2017",
+   "topic": "resande",
+   "label": "Påstigande vid bytespunkten före pandemin",
+   "value": 18800,
+   "unit": "påstigande per vardagsdygn",
+   "year": 2017,
+   "kind": "uppmätt",
+   "note": "Rapporten anger en minskning med 24 procent till 2024.",
+   "source": {
+    "title": "Lägesbild för den regionala stadskärnan Kungens kurva Skärholmen",
+    "url": "https://www.regionstockholm.se/4a5c14/contentassets/bb3e39ecd0134c349d20151f36179fc4/lagesbild-regional-stadskarna-kungens-kurva-skarholmen-2017-2024.pdf"
+   }
+  },
+  {
+   "id": "tbana-2022",
+   "topic": "resande",
+   "label": "Påstigande på tunnelbanestationen",
+   "value": 10100,
+   "unit": "påstigande per vintervardag",
+   "year": 2022,
+   "kind": "uppmätt",
+   "note": "Manuella mätningar måndag–torsdag kl. 06–24.",
+   "source": {
+    "title": "Fakta om SL och länet 2022",
+    "url": "https://www.regionstockholm.se/495b8a/contentassets/d393cbd34cdc4b3485b7ae0538f48f42/fakta-om-sl-och-lanet-2022.pdf"
+   }
+  },
+  {
+   "id": "tbana-2021",
+   "topic": "resande",
+   "label": "Påstigande på tunnelbanestationen under pandemin",
+   "value": 9200,
+   "unit": "påstigande per vintervardag",
+   "year": 2021,
+   "kind": "uppmätt",
+   "note": "Stationskartan i årsrapporten.",
+   "source": {
+    "title": "Fakta om SL och länet 2021",
+    "url": "https://www.regionstockholm.se/495b8b/contentassets/654bc6f30ecd466a9bdd145297d82e6e/fakta-om-sl-och-lanet-2021.pdf"
+   }
+  },
+  {
+   "id": "buss-harledd",
+   "topic": "resande",
+   "label": "Ungefärligt antal busspåstigande",
+   "value": 4200,
+   "unit": "påstigande per vardagsdygn",
+   "year": 2024,
+   "kind": "härlett",
+   "note": "14 258 för hela bytespunkten 2024 minus 10 100 i tunnelbanan 2022 enligt Fakta om SL och länet 2022. Olika år, så osäkert.",
+   "source": {
+    "title": "Lägesbild för den regionala stadskärnan Kungens kurva Skärholmen",
+    "url": "https://www.regionstockholm.se/4a5c14/contentassets/bb3e39ecd0134c349d20151f36179fc4/lagesbild-regional-stadskarna-kungens-kurva-skarholmen-2017-2024.pdf"
+   }
+  },
+  {
+   "id": "besok-ar",
+   "topic": "besök",
+   "label": "Besökare per år i centrumet",
+   "value": 14000000,
+   "unit": "besök per år",
+   "year": 2015,
+   "kind": "påstått",
+   "note": "Uppgift från försäljningen 2015, före pandemin och flera stora butiksbyten. Andra branschuppgifter från samma tid anger 13–15 miljoner.",
+   "source": {
+    "title": "Grosvenor köper Skärholmen Centrum för 3,5 miljarder",
+    "url": "https://www.fastighetsvarlden.se/notiser/klart-grosvenor-koper-skarholmens-centrum/"
+   }
+  },
+  {
+   "id": "besok-dag",
+   "topic": "besök",
+   "label": "Besök en genomsnittlig dag",
+   "value": 38000,
+   "unit": "besök per dag",
+   "year": 2015,
+   "kind": "härlett",
+   "note": "14 miljoner delat med 365, avrundat. Snitt över alla dagar, inte en uppmätt vardag, och bygger på en branschuppgift.",
+   "source": {
+    "title": "Grosvenor köper Skärholmen Centrum för 3,5 miljarder",
+    "url": "https://www.fastighetsvarlden.se/notiser/klart-grosvenor-koper-skarholmens-centrum/"
+   }
+  },
+  {
+   "id": "upptagning",
+   "topic": "besök",
+   "label": "Boende i upptagningsområdet",
+   "value": 300000,
+   "unit": "personer",
+   "year": 2016,
+   "kind": "påstått",
+   "note": "Centrumfakta i branschpress. Hur området avgränsats framgår inte.",
+   "source": {
+    "title": "Ansiktslyftning för Skärholmen",
+    "url": "https://www.dagenshandel.se/article/view/340715/ansiktslyftning_for_skarholmen"
+   }
+  },
+  {
+   "id": "omsattning",
+   "topic": "handel",
+   "label": "Centrumets omsättning",
+   "value": 2,
+   "unit": "miljarder kr per år",
+   "year": 2015,
+   "kind": "påstått",
+   "note": "Kring 2 miljarder vid försäljningen. Ingen nyare siffra hittad.",
+   "source": {
+    "title": "Jätte med potential för högre avkastning",
+    "url": "https://www.fastighetsvarlden.se/analys-fakta/affarsanalyser/jatte-med-potential-for-hogre-avkastning/"
+   }
+  },
+  {
+   "id": "yta-total",
+   "topic": "handel",
+   "label": "Uthyrbar yta",
+   "value": 97978,
+   "unit": "m²",
+   "year": 2016,
+   "kind": "påstått",
+   "note": "Varav 64 405 m² handel.",
+   "source": {
+    "title": "Ansiktslyftning för Skärholmen",
+    "url": "https://www.dagenshandel.se/article/view/340715/ansiktslyftning_for_skarholmen"
+   }
+  },
+  {
+   "id": "verksamheter",
+   "topic": "handel",
+   "label": "Butiker, restauranger och verksamheter",
+   "value": 180,
+   "unit": "verksamheter",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Centrumet skriver \"över 180\". Årtalet avser när sidan lästes.",
+   "source": {
+    "title": "Om SKHLM",
+    "url": "https://www.skhlm.se/infor-besoket/om-skhlm/"
+   }
+  },
+  {
+   "id": "kopeskilling",
+   "topic": "handel",
+   "label": "Bedömt pris när Grosvenor köpte centrumet",
+   "value": 3.5,
+   "unit": "miljarder kr",
+   "year": 2015,
+   "kind": "påstått",
+   "note": "Tidningens bedömning. Priset var hemligt.",
+   "source": {
+    "title": "Grosvenor köper Skärholmen Centrum för 3,5 miljarder",
+    "url": "https://www.fastighetsvarlden.se/notiser/klart-grosvenor-koper-skarholmens-centrum/"
+   }
+  },
+  {
+   "id": "p-platser",
+   "topic": "parkering",
+   "label": "Platser i centrumets parkeringshus",
+   "value": 3300,
+   "unit": "platser",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Operatörens uppgift. Årtalet avser när sidan lästes.",
+   "source": {
+    "title": "Skärholmen Centrum, P-hus, Aimo Park",
+    "url": "https://www.aimopark.se/stader/skarholmen/skarholmen-centrum-p-hus/"
+   }
+  },
+  {
+   "id": "p-fri",
+   "topic": "parkering",
+   "label": "Fri parkering vid besök",
+   "value": 3,
+   "unit": "timmar",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Kräver p-skiva eller aktiverad parkering i appen.",
+   "source": {
+    "title": "Om SKHLM",
+    "url": "https://www.skhlm.se/infor-besoket/om-skhlm/"
+   }
+  },
+  {
+   "id": "p-avgift",
+   "topic": "parkering",
+   "label": "Avgift efter de fria timmarna",
+   "value": 11,
+   "unit": "kr per timme",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Gäller efter tre timmar. Serviceavgift kan tillkomma.",
+   "source": {
+    "title": "Skärholmen Centrum, P-hus, Aimo Park",
+    "url": "https://www.aimopark.se/stader/skarholmen/skarholmen-centrum-p-hus/"
+   }
+  },
+  {
+   "id": "p-stanger",
+   "topic": "öppettider",
+   "label": "Parkeringshuset stänger",
+   "value": 23,
+   "unit": "klockslag",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "In- och utfart kl. 05–23 alla dagar, parkeringsförbud övrig tid.",
+   "source": {
+    "title": "Skärholmen Centrum, P-hus, Aimo Park",
+    "url": "https://www.aimopark.se/stader/skarholmen/skarholmen-centrum-p-hus/"
+   }
+  },
+  {
+   "id": "otrygg-stadsdel",
+   "topic": "trygghet",
+   "label": "Otrygga i bostadsområdet, stadsdelen Skärholmen",
+   "value": 34,
+   "unit": "procent",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "Ungefär 29 procent 2023, avläst ur diagram. Bara 99 svar 2026, så förändringen är osäker.",
+   "source": {
+    "title": "Trygghetsmätning 2026, Skärholmen",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/undersokningar/trygghetsmatningen/skarholmen---trygghetsmatning-2026.pdf"
+   }
+  },
+  {
+   "id": "otrygg-sdo",
+   "topic": "trygghet",
+   "label": "Otrygga i bostadsområdet, hela stadsdelsområdet",
+   "value": 28,
+   "unit": "procent",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "Ned från 32 procent 2023. Hela staden ligger på ungefär 13 procent.",
+   "source": {
+    "title": "Trygghetsmätning 2026, Skärholmen",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/undersokningar/trygghetsmatningen/skarholmen---trygghetsmatning-2026.pdf"
+   }
+  },
+  {
+   "id": "otrygg-kvall",
+   "topic": "trygghet",
+   "label": "Otrygga kvällstid i Skärholmen",
+   "value": 34,
+   "unit": "procent",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "Jämfört med 17 procent i hela staden. Stadens mätning, återgiven av fastighetsägarföreningen.",
+   "source": {
+    "title": "Flera mätningar visar positiv trygghetsutveckling i Skärholmen",
+    "url": "https://www.skarholmensfastighetsagare.se/aktuellt/flera-matningar-visar-positiv-trygghetsutveckling-i-skarholmen/"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1965,
+   "text": "Ikea öppnar i Kungens kurva den 18 juni, på andra sidan kommungränsen.",
+   "source": {
+    "title": "Kungens kurva, Wikipedia",
+    "url": "https://sv.wikipedia.org/wiki/Kungens_kurva"
+   }
+  },
+  {
+   "year": 1967,
+   "text": "Tunnelbanestationen tas i bruk den 1 mars.",
+   "source": {
+    "title": "Skärholmen tunnelbanestation",
+    "url": "https://stockholmstunnelbana.se/roda-linjen/skarholmen/"
+   }
+  },
+  {
+   "year": 1968,
+   "text": "Centrumet invigs den 8 september i närvaro av prins Bertil. Två dagar senare skriver Dagens Nyheter \"Riv Skärholmen\", och debatten växer till en uppgörelse med hela rekordårens byggande.",
+   "source": {
+    "title": "Skärholmsdebatten, Wikipedia",
+    "url": "https://sv.wikipedia.org/wiki/Sk%C3%A4rholmsdebatten"
+   }
+  },
+  {
+   "year": 2005,
+   "text": "Loppmarknaden, som länge använt en del av det för stora parkeringshuset, har flyttat till Vårbergs centrum.",
+   "source": {
+    "title": "Skärholmen Centrum, Wikipedia",
+    "url": "https://sv.wikipedia.org/wiki/Sk%C3%A4rholmen_Centrum"
+   }
+  },
+  {
+   "year": 2015,
+   "text": "Grosvenor köper centrumet av Royal Bank of Scotland.",
+   "source": {
+    "title": "Grosvenor köper Skärholmen Centrum för 3,5 miljarder",
+    "url": "https://www.fastighetsvarlden.se/notiser/klart-grosvenor-koper-skarholmens-centrum/"
+   }
+  },
+  {
+   "year": 2016,
+   "text": "Fokus Skärholmen startar med målet minst 4 000 nya bostäder. Planen har sedan vuxit.",
+   "source": {
+    "title": "Skärholmen ska växa med 9500 bostäder",
+    "url": "https://www.mitti.se/stockholm/skarholmen/skarholmen-ska-vaxa-med-9500-bostader/"
+   }
+  },
+  {
+   "year": 2020,
+   "text": "Start-PM för centrala Skärholmen antas den 12 november.",
+   "source": {
+    "title": "Utveckling av centrala Skärholmen (länken gick inte att öppna)",
+    "url": null
+   }
+  },
+  {
+   "year": 2025,
+   "text": "Willys öppnar i centrumet den 22 maj.",
+   "source": {
+    "title": "Nu öppnar lågprisjätten i Skärholmen",
+    "url": "https://www.mitti.se/stockholm/skarholmen/nu-oppnar-lagprisjatten-i-skarholmen/"
+   }
+  },
+  {
+   "year": 2025,
+   "text": "Handlare protesterar mot att Skärholmsgången vid polishuset stängts för allmän trafik.",
+   "source": {
+    "title": "Ilska när centrumgata stängts av",
+    "url": "https://www.mitti.se/stockholm/skarholmen/ilska-nar-centrumgata-stangts-av-vi-har-tappat-vara-kunder/"
+   }
+  },
+  {
+   "year": 2025,
+   "text": "Restaurangerna Indian Brasserie och Sigges Husman öppnar i september.",
+   "source": {
+    "title": "Flera nyöppningar i Skärholmens centrum",
+    "url": "https://www.mitti.se/stockholm/skarholmen/flera-nyoppningar-i-skarholmens-centrum/"
+   }
+  }
+ ],
+ "tensions": [
+  {
+   "title": "Polisens framkomlighet mot handlarnas kunder",
+   "text": "Skärholmsgången är stängd för allmän trafik vid polishuset. Handlarna säger att kunder och varuleveranser försvinner. Polisen vill inte ha fasta besöksplatser, eftersom letande bilar kan hindra utryckning.",
+   "sources": [
+    {
+     "title": "Polisen blockerar gatan – företagarna hotas av konkurs",
+     "url": "https://www.battrestadsdel.se/skarholmen_stadsdelsomrade/skarholmen/polisen-blockerar-gatan-foretagarna-hotas-av-konkurs-har-ar-var-losning/"
+    },
+    {
+     "title": "Ilska när centrumgata stängts av",
+     "url": "https://www.mitti.se/stockholm/skarholmen/ilska-nar-centrumgata-stangts-av-vi-har-tappat-vara-kunder/"
+    }
+   ]
+  },
+  {
+   "title": "Tryggare område, men inte tydligt runt centrum",
+   "text": "Otryggheten har minskat i stadsdelsområdet som helhet, men i stadsdelen Skärholmen pekar mätningen åt andra hållet. Underlaget där är litet, 99 svar.",
+   "sources": [
+    {
+     "title": "Trygghetsmätning 2026, Skärholmen",
+     "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/undersokningar/trygghetsmatningen/skarholmen---trygghetsmatning-2026.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Fler invånare, färre resenärer",
+   "text": "Befolkningen växer och tusentals bostäder planeras, men resandet vid bytespunkten låg 2024 en fjärdedel under 2017. Rapporten pekar på distansarbete och ändrade resvanor.",
+   "sources": [
+    {
+     "title": "Lägesbild för den regionala stadskärnan Kungens kurva Skärholmen",
+     "url": "https://www.regionstockholm.se/4a5c14/contentassets/bb3e39ecd0134c349d20151f36179fc4/lagesbild-regional-stadskarna-kungens-kurva-skarholmen-2017-2024.pdf"
+    },
+    {
+     "title": "Fokus Skärholmen",
+     "url": "https://vaxer.stockholm/omraden/stadsutvecklingsomraden/fokusskarholmen/"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "title": "Ett garage som alltid varit för stort",
+   "text": "Det byggdes för 4 000 bilar, men så många kom aldrig. Delar har varit loppmarknad och andra lokaler. I dag anges 3 300 platser. Aktuell beläggning är okänd.",
+   "sources": [
+    {
+     "title": "Skärholmen – storcentrum för bilåldern",
+     "url": "https://www.svenskabostader.se/var-historia/omraden/skarholmen--storcentrum-for-bilaldern/"
+    },
+    {
+     "title": "Skärholmen, Stockholmskällan",
+     "url": "https://stockholmskallan.stockholm.se/teman/Stockholmsplatser/skarholmen/"
+    },
+    {
+     "title": "Skärholmen Centrum, P-hus, Aimo Park",
+     "url": "https://www.aimopark.se/stader/skarholmen/skarholmen-centrum-p-hus/"
+    }
+   ]
+  },
+  {
+   "title": "Skärholmsgången",
+   "text": "En rad små specialbutiker och salonger vid polishuset som har tappat biltrafiken och skulle behöva fler som kommer till fots.",
+   "sources": [
+    {
+     "title": "Polisen blockerar gatan – företagarna hotas av konkurs",
+     "url": "https://www.battrestadsdel.se/skarholmen_stadsdelsomrade/skarholmen/polisen-blockerar-gatan-foretagarna-hotas-av-konkurs-har-ar-var-losning/"
+    }
+   ]
+  },
+  {
+   "title": "Måsholmstorget och Vårbergsvägen",
+   "text": "Den möjliga gånglänken till Kungens kurva är i dag trafikseparerad och kan enligt staden upplevas som otrygg.",
+   "sources": [
+    {
+     "title": "Utveckling av centrala Skärholmen (länken gick inte att öppna)",
+     "url": null
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "title": "Utveckling av centrala Skärholmen",
+   "text": "250–300 bostäder, arbetsplatser, centrumverksamhet och kultur runt Måsholmstorget. Vårbergsvägen blir stadsgata med tydligare koppling till Kungens kurva.",
+   "status": "Start-PM antaget 2020. Nästa steg är samråd, utan tidsplan.",
+   "sources": [
+    {
+     "title": "Utveckling av centrala Skärholmen (länken gick inte att öppna)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "title": "Fokus Skärholmen",
+   "text": "Cirka 9 000 bostäder i 30 detaljplaner i Vårberg, Skärholmen, Sätra och Bredäng, med skolor, idrottshallar, torg och parker.",
+   "status": "Pågår. Staden anger 1 400 färdigställda bostäder.",
+   "sources": [
+    {
+     "title": "Fokus Skärholmen",
+     "url": "https://vaxer.stockholm/omraden/stadsutvecklingsomraden/fokusskarholmen/"
+    }
+   ]
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Kungens kurva (Ikea, Heron City, Livli)",
+   "km": null,
+   "pull": "Runt 150 butiker, restauranger och nöjen, bland annat Ikea, trampolinpark och lekland. Kommunen uppger omkring 20 miljoner besökare per år.",
+   "source": {
+    "title": "Kungens Kurva, Upplev Huddinge",
+    "url": "https://upplev.huddinge.se/se-och-gora/shopping-och-noje/kungens-kurva.html"
+   }
+  },
+  {
+   "name": "Vårbergs centrum",
+   "km": null,
+   "pull": "Dit flyttade Skärholmens loppmarknad 2005. Om den är kvar i dag är inte kontrollerat.",
+   "source": {
+    "title": "Skärholmen Centrum, Wikipedia",
+    "url": "https://sv.wikipedia.org/wiki/Sk%C3%A4rholmen_Centrum"
+   }
+  }
+ ],
+ "voices": [
+  {
+   "text": "En frisör vid Skärholmsgången säger att kunder har kunnat parkera där i 50 år, men att de nu inte ens får köra in och vända eller hämta varor.",
+   "source": {
+    "title": "Ilska när centrumgata stängts av",
+    "url": "https://www.mitti.se/stockholm/skarholmen/ilska-nar-centrumgata-stangts-av-vi-har-tappat-vara-kunder/"
+   }
+  },
+  {
+   "text": "Handlaren bakom en afrobutik, på plats i 15 år, uppger att omsättningen fallit 80 procent på två år och att det var butikerna som gav den delen av gatan liv.",
+   "source": {
+    "title": "Polisen blockerar gatan – företagarna hotas av konkurs",
+    "url": "https://www.battrestadsdel.se/skarholmen_stadsdelsomrade/skarholmen/polisen-blockerar-gatan-foretagarna-hotas-av-konkurs-har-ar-var-losning/"
+   }
+  },
+  {
+   "text": "Läsare klagar på att det blivit svårt att lämna och hämta folk vid tunnelbanan sedan gatan stängdes.",
+   "source": {
+    "title": "Ilska när centrumgata stängts av",
+    "url": "https://www.mitti.se/stockholm/skarholmen/ilska-nar-centrumgata-stangts-av-vi-har-tappat-vara-kunder/"
+   }
+  }
+ ],
+ "gaps": [
+  "Sökverktygets tak på 50 träffar nåddes efter första omgången. Den andra omgången, 12 sökningar, gav inget. Det som saknas nedan kan alltså finnas publicerat. Fakta bygger på sökutdrag, inte på hela dokument.",
+  "Aktuella besökstal och omsättning för centrumet. Siffrorna är från omkring 2015, och ingen mätning av en vanlig vardag hittades.",
+  "Antal som arbetar i centrumet och stadsdelen.",
+  "Hur besökarna tar sig dit: andel gående, buss, tunnelbana och bil.",
+  "Stadsdelens egen åldersfördelning och hushållstyper. Stadens områdesfakta för 2025 finns, men siffrorna gick inte att läsa säkert ur utdraget.",
+  "Uppmätt busstrafik per hållplats och linje.",
+  "Beläggning i parkeringshuset och vilken parkeringsmodul på kartan som motsvarar det.",
+  "Butikernas, bibliotekets, simhallens och torghandelns öppettider, samt besökstal för bibliotek och stadsteater.",
+  "Torghandelns historia och villkor.",
+  "Avstånd till konkurrenterna, därför är km null. Uppgifter om Liljeholmstorget, Huddinge centrum och andra konkurrerande centrum saknas också.",
+  "Läget för Spårväg syd.",
+  "Vilka av kartans verksamheter som har stängt. Ica och Coop har stängt enligt lokalpressen men finns inte i modullistan.",
+  "1 av källornas länkar gick inte att öppna och är borttagna."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "citywerk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "En stadsdel som modulsynt: verksamheter är moduler, öppettider är rattar, signalen är människor.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node test/smoke.mjs",
+    "check": "node tools/check.mjs",
+    "city": "node tools/city.mjs",
+    "ideas": "node tools/ideas.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  },
+  "license": "MIT"
+}

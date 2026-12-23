@@ -1,0 +1,641 @@
+{
+ "slug": "kvarnholmen",
+ "name": "Kvarnholmen",
+ "subtitle": "Stadskärna som tappat kedjor till Giraffen, men där vakanserna uppges ha halverats sedan 2024",
+ "updated": "2026-12-23",
+ "summary": "Kvarnholmen är Kalmars stadskärna, med handel, krogar, bostäder, universitet och station tätt ihop. Ägandet är delat. Den största sammanhållna handelsfastigheten jag hittade är Baronen, som Fastighets AB Regio köpte 2016 och som P&E Fastighetspartner förvaltar. Rizzo, Elgiganten, McDonald's och Gina Tricot lämnade Baronen 2024 till januari 2025, och i oktober 2025 meddelade Kappahl flytt från Storgatan till Giraffen. Kalmar Citys vd säger i augusti 2026 att trenden har vänt: 10 procent av butiksytan stod tom 2024 och andelen har sedan halverats. Fler bor här än förr, men 27 procent av de boende känner sig otrygga på kvällen och Kalmar C pekas ut särskilt. Outnyttjat är framför allt lediga lokaler, flödet vid bussterminalen och den fria kommunala gatuparkeringen på kvällar och helger. Underlaget är ofullständigt: sökningen nådde sitt tak innan historia, arbetsplatser och besöksflöden kunde beläggas.",
+ "facts": [
+  {
+   "id": "folk-2017",
+   "topic": "befolkning",
+   "label": "Folkmängd i stadsdelen Kvarnholmen",
+   "value": 1847,
+   "unit": "personer",
+   "year": 2017,
+   "kind": "uppmätt",
+   "note": "SCB-data bearbetade av kommunen. Gäller stadsdelen, inte 850-metersradien.",
+   "source": {
+    "title": "Folkmängd tätorter och stadsdelar 2017, Kalmar kommun",
+    "url": "https://kalmar.se/download/18.c6f376c16e81501b99463/1574951013300/Folkm%C3%A4ngd%20t%C3%A4torter%20och%20stadsdelar%202017.pdf"
+   }
+  },
+  {
+   "id": "folk-2010",
+   "topic": "befolkning",
+   "label": "Folkmängd i stadsdelen Kvarnholmen",
+   "value": 1613,
+   "unit": "personer",
+   "year": 2010,
+   "kind": "uppmätt",
+   "note": "Samma tabell och område som siffran för 2017.",
+   "source": {
+    "title": "Folkmängd tätorter och stadsdelar 2017, Kalmar kommun",
+    "url": "https://kalmar.se/download/18.c6f376c16e81501b99463/1574951013300/Folkm%C3%A4ngd%20t%C3%A4torter%20och%20stadsdelar%202017.pdf"
+   }
+  },
+  {
+   "id": "folk-okning",
+   "topic": "befolkning",
+   "label": "Befolkningsökning 2010–2017",
+   "value": 14.5,
+   "unit": "procent",
+   "year": 2017,
+   "kind": "härlett",
+   "note": "(1 847 − 1 613) / 1 613.",
+   "source": {
+    "title": "Folkmängd tätorter och stadsdelar 2017, Kalmar kommun",
+    "url": "https://kalmar.se/download/18.c6f376c16e81501b99463/1574951013300/Folkm%C3%A4ngd%20t%C3%A4torter%20och%20stadsdelar%202017.pdf"
+   }
+  },
+  {
+   "id": "folk-2022",
+   "topic": "befolkning",
+   "label": "Invånare i valdistriktet Kvarnholmen",
+   "value": 1991,
+   "unit": "personer",
+   "year": 2022,
+   "kind": "uppmätt",
+   "note": "Andrahandskälla som anger SVT:s valplattform och SCB. Valdistriktet kan ha andra gränser än stadsdelen.",
+   "source": {
+    "title": "Kalmar Municipality, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Municipality"
+   }
+  },
+  {
+   "id": "sysselsatta-2022",
+   "topic": "befolkning",
+   "label": "Sysselsatta i valdistriktet Kvarnholmen",
+   "value": 82,
+   "unit": "procent",
+   "year": 2022,
+   "kind": "uppmätt",
+   "note": "Avser boende, inte arbetsplatser i området. Andrahandskälla.",
+   "source": {
+    "title": "Kalmar Municipality, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Municipality"
+   }
+  },
+  {
+   "id": "rostberattigade-2026",
+   "topic": "befolkning",
+   "label": "Röstberättigade i valdistriktet Kvarnholmen",
+   "value": 1843,
+   "unit": "personer",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "38 fler än 2022. Tyder på fortsatt men långsam tillväxt.",
+   "source": {
+    "title": "Valresultat för Kvarnholmen, Aftonbladet",
+    "url": "https://www.aftonbladet.se/valresultat/2026/kommunval/region-kalmar/kalmar/kvarnholmen-08800101"
+   }
+  },
+  {
+   "id": "buss-kommun-2018",
+   "topic": "resande",
+   "label": "Bussresor i Kalmar kommun",
+   "value": 3800000,
+   "unit": "resor per år",
+   "year": 2018,
+   "kind": "uppmätt",
+   "note": "Källan skriver drygt 3 800 000. Närmare 30 procent startade på Kalmar C.",
+   "source": {
+    "title": "Förstudie BRT Norra Vägen",
+    "url": "https://kalmar.se/download/18.6c49b7fb183c971b762124f/1666260289529/Forstudie-BRT-Norra-vagen.pdf"
+   }
+  },
+  {
+   "id": "buss-kalmarc-dag",
+   "topic": "resande",
+   "label": "Bussresor som startar på Kalmar C, dygnssnitt",
+   "value": 3100,
+   "unit": "resor per dag",
+   "year": 2018,
+   "kind": "härlett",
+   "note": "3,8 miljoner × 30 procent / 365, avrundat. En vanlig vardag ligger troligen högre än årssnittet.",
+   "source": {
+    "title": "Förstudie BRT Norra Vägen",
+    "url": "https://kalmar.se/download/18.6c49b7fb183c971b762124f/1666260289529/Forstudie-BRT-Norra-vagen.pdf"
+   }
+  },
+  {
+   "id": "terminal-2018",
+   "topic": "resande",
+   "label": "Personer som passerar bussterminalen vid Kalmar C",
+   "value": 7000,
+   "unit": "personer per dag",
+   "year": 2018,
+   "kind": "påstått",
+   "note": "Uppgift i en artikel om terminalens upprustning. Mätmetod framgår inte.",
+   "source": {
+    "title": "Lyft för bussterminal i Kalmar, Bussmagasinet",
+    "url": "https://www.bussmagasinet.se/2018/11/lyft-for-bussterminal-i-kalmar/"
+   }
+  },
+  {
+   "id": "lanstrafik-2025",
+   "topic": "resande",
+   "label": "Resor i länets kollektivtrafik",
+   "value": 10.6,
+   "unit": "miljoner resor per år",
+   "year": 2025,
+   "kind": "påstått",
+   "note": "Trafikhuvudmannens egen statistik för hela länet. Nivån 2019 var 11,3 miljoner.",
+   "source": {
+    "title": "Statistik från Kalmar länstrafik",
+    "url": "https://utveckling.regionkalmar.se/utvecklingsomraden/kollektivtrafik/statistik-fran-kalmar-lanstrafik/"
+   }
+  },
+  {
+   "id": "p-taxa-hog",
+   "topic": "parkering",
+   "label": "Timavgift på övriga platser, däribland gul zon KK2",
+   "value": 14,
+   "unit": "kr per timme",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Kommunens publicerade taxa. Högst 3 timmar i gul zon.",
+   "source": {
+    "title": "Parkering - besökare och pendlare, Kalmar kommun",
+    "url": "https://kalmar.se/trafik-och-resor/parkering/parkering---besokare-och-pendlare.html"
+   }
+  },
+  {
+   "id": "p-taxa-lag",
+   "topic": "parkering",
+   "label": "Timavgift i den billigare taxan (KK3, KK4, KK5)",
+   "value": 7,
+   "unit": "kr per timme",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Kommunens publicerade taxa för grön- och orangemarkerade platser samt gul zon KK3.",
+   "source": {
+    "title": "Parkering - besökare och pendlare, Kalmar kommun",
+    "url": "https://kalmar.se/trafik-och-resor/parkering/parkering---besokare-och-pendlare.html"
+   }
+  },
+  {
+   "id": "p-dag",
+   "topic": "parkering",
+   "label": "Dagsbiljett på Kvarnholmen",
+   "value": 30,
+   "unit": "kr per dag",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Gäller grön och orange zon.",
+   "source": {
+    "title": "Parkering - besökare och pendlare, Kalmar kommun",
+    "url": "https://kalmar.se/trafik-och-resor/parkering/parkering---besokare-och-pendlare.html"
+   }
+  },
+  {
+   "id": "p-slut",
+   "topic": "parkering",
+   "label": "Klockslag då avgiften upphör på vardagar",
+   "value": 18,
+   "unit": "klockan",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Avgift tas vardagar 9–18, utom dag före söndag och helgdag.",
+   "source": {
+    "title": "Parkering - besökare och pendlare, Kalmar kommun",
+    "url": "https://kalmar.se/trafik-och-resor/parkering/parkering---besokare-och-pendlare.html"
+   }
+  },
+  {
+   "id": "p-roda",
+   "topic": "parkering",
+   "label": "Gratis korttidsplatser i röd zon",
+   "value": 150,
+   "unit": "platser",
+   "year": 2025,
+   "kind": "påstått",
+   "note": "Kommunen anger cirka 150. Normalt 1 timme med p-skiva, 2 timmar i december 2025.",
+   "source": {
+    "title": "Julparkering på Kvarnholmen, Kalmar kommun",
+    "url": "https://kalmar.se/trafik-och-resor/arkiv/nyhetsarkiv/nyheter/2025-12-01-julparkering-pa-kvarnholmen.html"
+   }
+  },
+  {
+   "id": "vakans-2024",
+   "topic": "handel",
+   "label": "Tom butiksyta på Kvarnholmen",
+   "value": 10,
+   "unit": "procent",
+   "year": 2024,
+   "kind": "påstått",
+   "note": "Uppgift från Kalmar Citys vd Anders Stensson.",
+   "source": {
+    "title": "Citychefen: Trenden har vänt på Kvarnholmen, Barometern",
+    "url": "https://www.barometern.se/kalmar/efter-butiksdoden-nu-vander-trenden-pa-kvarnholmen/"
+   }
+  },
+  {
+   "id": "vakans-2026",
+   "topic": "handel",
+   "label": "Tom butiksyta på Kvarnholmen",
+   "value": 5,
+   "unit": "procent",
+   "year": 2026,
+   "kind": "härlett",
+   "note": "Hälften av 10 procent, eftersom artikeln säger att siffran halverats. Bygger på citybolagets uppgift.",
+   "source": {
+    "title": "Citychefen: Trenden har vänt på Kvarnholmen, Barometern",
+    "url": "https://www.barometern.se/kalmar/efter-butiksdoden-nu-vander-trenden-pa-kvarnholmen/"
+   }
+  },
+  {
+   "id": "baronen-yta",
+   "topic": "handel",
+   "label": "Lokalyta i Baronen",
+   "value": 21000,
+   "unit": "m²",
+   "year": 2016,
+   "kind": "påstått",
+   "note": "Handel, kontor, hotell, restaurang och bio. Samma yta anges i en notis 2024.",
+   "source": {
+    "title": "Regio förvärvar Baronen köpcenter, Fastighetsvärlden",
+    "url": "https://www.fastighetsvarlden.se/notiser/regio-forvarvar-baronen-kopcenter-i-kalmar/"
+   }
+  },
+  {
+   "id": "baronen-butiker",
+   "topic": "handel",
+   "label": "Butiker i Baronen vid köpet",
+   "value": 40,
+   "unit": "butiker",
+   "year": 2016,
+   "kind": "påstått",
+   "note": "Flera har stängt sedan dess, så antalet är sannolikt inaktuellt.",
+   "source": {
+    "title": "Regio förvärvar Baronen köpcenter, Fastighetsvärlden",
+    "url": "https://www.fastighetsvarlden.se/notiser/regio-forvarvar-baronen-kopcenter-i-kalmar/"
+   }
+  },
+  {
+   "id": "giraffen-besok",
+   "topic": "besök",
+   "label": "Besök på konkurrenten Giraffen",
+   "value": 6.2,
+   "unit": "miljoner per år",
+   "year": 2017,
+   "kind": "påstått",
+   "note": "Uppgift från dåvarande ägaren Alecta. Gäller inte Kvarnholmen.",
+   "source": {
+    "title": "Miljonsatsning ska ge Giraffen ett lyft, Barometern",
+    "url": "https://www.barometern.se/kalmar/miljonsatsning-ska-ge-giraffen-ett-lyft/"
+   }
+  },
+  {
+   "id": "giraffen-oms",
+   "topic": "handel",
+   "label": "Omsättning på konkurrenten Giraffen",
+   "value": 1.2,
+   "unit": "miljarder kr per år",
+   "year": 2017,
+   "kind": "påstått",
+   "note": "Uppgift från dåvarande ägaren Alecta.",
+   "source": {
+    "title": "Miljonsatsning ska ge Giraffen ett lyft, Barometern",
+    "url": "https://www.barometern.se/kalmar/miljonsatsning-ska-ge-giraffen-ett-lyft/"
+   }
+  },
+  {
+   "id": "otrygg-kvall",
+   "topic": "trygghet",
+   "label": "Boende på Kvarnholmen som är otrygga kvällstid",
+   "value": 27,
+   "unit": "procent",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "Ganska eller mycket otrygg. Enkät av Embrace Safety, 4 721 svar i kommunen, svarsandel 30,8 procent.",
+   "source": {
+    "title": "Lokal trygghetsundersökning medborgare Kalmar kommun",
+    "url": "https://kalmar.se/download/18.72c7321c19b2bd18968d428b/1770217007064/Resultatrapport%20trygghet%20medborgare%202025%20Kalmar%20kommun%202026-01-21.pdf"
+   }
+  },
+  {
+   "id": "otrygg-kommun",
+   "topic": "trygghet",
+   "label": "Otrygga kvällstid i hela kommunen",
+   "value": 20.3,
+   "unit": "procent",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "Jämförelsetal ur samma enkät.",
+   "source": {
+    "title": "Lokal trygghetsundersökning medborgare Kalmar kommun",
+    "url": "https://kalmar.se/download/18.72c7321c19b2bd18968d428b/1770217007064/Resultatrapport%20trygghet%20medborgare%202025%20Kalmar%20kommun%202026-01-21.pdf"
+   }
+  },
+  {
+   "id": "otrygg-kvinnor",
+   "topic": "trygghet",
+   "label": "Kvinnor på Kvarnholmen som är otrygga kvällstid",
+   "value": 34.8,
+   "unit": "procent",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "Motsvarande andel bland män är 15,0 procent.",
+   "source": {
+    "title": "Lokal trygghetsundersökning medborgare Kalmar kommun",
+    "url": "https://kalmar.se/download/18.72c7321c19b2bd18968d428b/1770217007064/Resultatrapport%20trygghet%20medborgare%202025%20Kalmar%20kommun%202026-01-21.pdf"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1977,
+   "text": "Varuhuset KS byter namn till Baronen Köpcenter, efter ägaren baron Gustaf de Geer.",
+   "source": {
+    "title": "Baronen Köpcenter",
+    "url": "https://baronenkalmar.se/baronen/"
+   }
+  },
+  {
+   "year": 2011,
+   "text": "CBRE Global Investors köper Baronen av Geerinvest.",
+   "source": {
+    "title": "Baronen Köpcenter",
+    "url": "https://baronenkalmar.se/baronen/"
+   }
+  },
+  {
+   "year": 2011,
+   "text": "Kommunfullmäktige antar en fördjupad översiktsplan med visionen Förädla unika Kvarnholmen.",
+   "source": {
+    "title": "Fördjupad översiktsplan för Kvarnholmen (pdf)",
+    "url": "https://mta-sts.kalmar.se/download/18.395aa1ce193decdc8c649d97/1737038047465/F%C3%B6rdjupad%20%C3%B6versiktsplan%20Kvarnholmen.pdf"
+   }
+  },
+  {
+   "year": 2016,
+   "text": "Fastighets AB Regio köper Baronen. Fastighetsvärlden bedömer priset till ungefär en halv miljard kronor.",
+   "source": {
+    "title": "Regio förvärvar Baronen köpcenter, Fastighetsvärlden",
+    "url": "https://www.fastighetsvarlden.se/notiser/regio-forvarvar-baronen-kopcenter-i-kalmar/"
+   }
+  },
+  {
+   "year": 2018,
+   "text": "Upprustningen av bussterminalen vid Centralstationen påbörjas.",
+   "source": {
+    "title": "Lyft för bussterminal i Kalmar, Bussmagasinet",
+    "url": "https://www.bussmagasinet.se/2018/11/lyft-for-bussterminal-i-kalmar/"
+   }
+  },
+  {
+   "year": 2023,
+   "text": "De första boende flyttar in på Fredriksskans. Flödet i stadskärnan uppges vara nära nivån före pandemin.",
+   "source": {
+    "title": "Så ska Kalmar city utvecklas, KalmarPosten",
+    "url": "https://kalmarposten.se/ekonomi-arbetsliv/naringsliv/sa-ska-kalmar-city-utvecklas/"
+   }
+  },
+  {
+   "year": 2024,
+   "text": "McDonald's stänger i Baronen den 22 december. Rizzo och Elgiganten har också lämnat sedan januari.",
+   "source": {
+    "title": "Nya hyresgäster på väg in i Baronen, Barometern",
+    "url": "https://www.barometern.se/kalmar/nya-hyresgaster-pa-vag-in-i-baronen-finns-ett-bra-intresse/"
+   }
+  },
+  {
+   "year": 2025,
+   "text": "Kappahl meddelar att butiken på Storgatan stänger och flyttar till Kvarteret Giraffen.",
+   "source": {
+    "title": "Chocken för Kalmar city, Barometern",
+    "url": "https://www.barometern.se/kalmar/chocken-for-kalmar-city-kappahl-flyttar-till-giraffen/"
+   }
+  },
+  {
+   "year": 2026,
+   "text": "Kalmar Citys vd säger att trenden har vänt och att de tomma butiksytorna halverats på två år.",
+   "source": {
+    "title": "Citychefen: Trenden har vänt på Kvarnholmen, Barometern",
+    "url": "https://www.barometern.se/kalmar/efter-butiksdoden-nu-vander-trenden-pa-kvarnholmen/"
+   }
+  }
+ ],
+ "tensions": [
+  {
+   "title": "Vändning eller utarmning",
+   "text": "Barometern skrev i oktober 2025 att utarmningen av cityhandeln eskalerar. I augusti 2026 säger citybolaget att vakanserna halverats. Den senare bilden kommer från en part och jag hittade ingen oberoende mätning.",
+   "sources": [
+    {
+     "title": "Chocken för Kalmar city, Barometern",
+     "url": "https://www.barometern.se/kalmar/chocken-for-kalmar-city-kappahl-flyttar-till-giraffen/"
+    },
+    {
+     "title": "Citychefen: Trenden har vänt, Barometern",
+     "url": "https://www.barometern.se/kalmar/efter-butiksdoden-nu-vander-trenden-pa-kvarnholmen/"
+    }
+   ]
+  },
+  {
+   "title": "En handelsstad, tre rivaler",
+   "text": "City, Giraffen och Hansa City marknadsförs gemensamt som Handelsstaden Kalmar. Samtidigt flyttar kedjor mellan dem, och McDonald's valde att satsa på Giraffen trots att Baronen uppges ha gått bra.",
+   "sources": [
+    {
+     "title": "Kalmar tävlar om titeln Sveriges bästa handelskommun, Svensk Handel",
+     "url": "https://www.svenskhandel.se/nyhetscenter/nyheter/ostersund-sveriges-basta-handelskommun2/"
+    },
+    {
+     "title": "McDonalds stänger i centrala Kalmar, Fastighetsvärlden",
+     "url": "https://www.fastighetsvarlden.se/notiser/mcdonalds-stangt-i-centrala-kalmar/"
+    }
+   ]
+  },
+  {
+   "title": "Knutpunkt och otrygg plats",
+   "text": "Kalmar C är stadsbussarnas stora knutpunkt men har också flera markeringar som otrygg plats. Vanligaste skälet är människor som stör ordningen, följt av bråk och våld samt synlig drogförsäljning.",
+   "sources": [
+    {
+     "title": "Lokal trygghetsundersökning medborgare Kalmar kommun",
+     "url": "https://kalmar.se/download/18.72c7321c19b2bd18968d428b/1770217007064/Resultatrapport%20trygghet%20medborgare%202025%20Kalmar%20kommun%202026-01-21.pdf"
+    },
+    {
+     "title": "Förstudie BRT Norra Vägen",
+     "url": "https://kalmar.se/download/18.6c49b7fb183c971b762124f/1666260289529/Forstudie-BRT-Norra-vagen.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Upplevd parkeringsbrist",
+   "text": "Kunder har angett för få parkeringar som en nackdel. Kommunen erbjuder samtidigt gratis korttidsplatser och fri parkering på helger, så frågan kan gälla läge och kännedom lika mycket som antal.",
+   "sources": [
+    {
+     "title": "Därför handlar folk inte på Kvarnholmen, Barometern",
+     "url": "https://www.barometern.se/kalmar/darfor-handlar-folk-inte-pa-kvarnholmen/"
+    },
+    {
+     "title": "Julparkering på Kvarnholmen, Kalmar kommun",
+     "url": "https://kalmar.se/trafik-och-resor/arkiv/nyhetsarkiv/nyheter/2025-12-01-julparkering-pa-kvarnholmen.html"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "title": "Lediga lokaler i Baronen",
+   "text": "I januari 2025 stod flera lokaler tomma i ett hus som är inomhus och redan rymmer bio, hotell och mat. Förvaltaren sade då att nya hyresgäster var på väg, så dagens läge behöver kontrolleras.",
+   "sources": [
+    {
+     "title": "Nya hyresgäster på väg in i Baronen, Barometern",
+     "url": "https://www.barometern.se/kalmar/nya-hyresgaster-pa-vag-in-i-baronen-finns-ett-bra-intresse/"
+    }
+   ]
+  },
+  {
+   "title": "Gratis gatuparkering när kontoren stängt",
+   "text": "Avgiften upphör klockan 18 på vardagar och tas inte ut på helger på kommunens allmänna platser. Det gynnar kvällsaktiviteter.",
+   "sources": [
+    {
+     "title": "Parkering - besökare och pendlare, Kalmar kommun",
+     "url": "https://kalmar.se/trafik-och-resor/parkering/parkering---besokare-och-pendlare.html"
+    }
+   ]
+  },
+  {
+   "title": "Bytesflödet på Kalmar C",
+   "text": "Alla åtta stadsbusslinjer trafikerade Kalmar C när förstudien gjordes. Omkring 70 procent av dem som startade där reste vidare längs Norra Vägen, bort från Kvarnholmen.",
+   "sources": [
+    {
+     "title": "Förstudie BRT Norra Vägen",
+     "url": "https://kalmar.se/download/18.6c49b7fb183c971b762124f/1666260289529/Forstudie-BRT-Norra-vagen.pdf"
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "title": "Hotell Ölandshamnen",
+   "text": "Hotell intill Universitetskajen och järnvägsstationen på Kvarnholmen 2:1.",
+   "status": "Listad bland pågående detaljplanearbeten och projekt. Exakt skede ej bekräftat.",
+   "sources": [
+    {
+     "title": "Innerstaden, Kalmar kommun",
+     "url": "https://kalmar.se/bygga-bo-och-miljo/samhallsutveckling/pagaende-detaljplanearbete-och-projekt/innerstaden.html"
+    }
+   ]
+  },
+  {
+   "title": "Mobilitetshus på Barlastholmen",
+   "text": "Samlad parkering för bilar och cyklar i hamnen, del av Kvarnholmen 2:6.",
+   "status": "Listad bland pågående detaljplanearbeten och projekt. Exakt skede ej bekräftat.",
+   "sources": [
+    {
+     "title": "Innerstaden, Kalmar kommun",
+     "url": "https://kalmar.se/bygga-bo-och-miljo/samhallsutveckling/pagaende-detaljplanearbete-och-projekt/innerstaden.html"
+    }
+   ]
+  },
+  {
+   "title": "Linnéuniversitetet, Eldaren 1 och 6",
+   "text": "Detaljplan för universitetets kvarter på Kvarnholmen.",
+   "status": "Listad bland pågående detaljplanearbeten och projekt. Exakt skede ej bekräftat.",
+   "sources": [
+    {
+     "title": "Innerstaden, Kalmar kommun",
+     "url": "https://kalmar.se/bygga-bo-och-miljo/samhallsutveckling/pagaende-detaljplanearbete-och-projekt/innerstaden.html"
+    }
+   ]
+  },
+  {
+   "title": "Tjärhovet",
+   "text": "Utbyggnad av hamnen på del av Kvarnholmen 2:26 och 2:11.",
+   "status": "Listad bland pågående detaljplanearbeten och projekt. Exakt skede ej bekräftat.",
+   "sources": [
+    {
+     "title": "Innerstaden, Kalmar kommun",
+     "url": "https://kalmar.se/bygga-bo-och-miljo/samhallsutveckling/pagaende-detaljplanearbete-och-projekt/innerstaden.html"
+    }
+   ]
+  },
+  {
+   "title": "Fördjupad översiktsplan för Kvarnholmen",
+   "text": "Händelsefattiga områden ska få nya byggnader, platser och funktioner. Blandad bebyggelse ska ge liv under fler timmar av dygnet.",
+   "status": "Antagen 2011-12-19",
+   "sources": [
+    {
+     "title": "Fördjupad översiktsplan för Kvarnholmen, Kalmar kommun",
+     "url": "https://kalmar.se/bygga-bo-och-miljo/samhallsutveckling/planering/oversiktlig-planering/fordjupade-oversiktsplaner/fordjupad-oversiktsplan-for-kvarnholmen.html"
+    }
+   ]
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Kvarteret Giraffen",
+   "km": null,
+   "pull": "Större kedjor samlade. Har lockat Kappahl från Storgatan, och McDonald's satsar vidare där.",
+   "source": {
+    "title": "Chocken för Kalmar city, Barometern",
+    "url": "https://www.barometern.se/kalmar/chocken-for-kalmar-city-kappahl-flyttar-till-giraffen/"
+   }
+  },
+  {
+   "name": "Hansa City",
+   "km": null,
+   "pull": "Väljs när det regnar. Upplevd parkeringsbrist och ojämna öppettider talar emot Kvarnholmen.",
+   "source": {
+    "title": "Därför handlar folk inte på Kvarnholmen, Barometern",
+    "url": "https://www.barometern.se/kalmar/darfor-handlar-folk-inte-pa-kvarnholmen/"
+   }
+  },
+  {
+   "name": "Ikea",
+   "km": null,
+   "pull": "Pekas ut i kommunens destinationsstrategi som viktig dragare för regionens besökare.",
+   "source": {
+    "title": "Destinationsstrategi Kalmar",
+    "url": "https://kalmar.se/download/18.395aa1ce193decdc8c64a30c/1737048595853/Destinationsstrategi%20Kalmar.pdf"
+   }
+  }
+ ],
+ "voices": [
+  {
+   "text": "Kunder väljer Hansa City framför Kvarnholmen när det regnar. De nämner också för få parkeringar och att butikerna inte har samma öppettider. Artikelns datum framgick inte.",
+   "source": {
+    "title": "Därför handlar folk inte på Kvarnholmen, Barometern",
+    "url": "https://www.barometern.se/kalmar/darfor-handlar-folk-inte-pa-kvarnholmen/"
+   }
+  },
+  {
+   "text": "Guldsmederna bakom Valdi på Kaggensgatan säljer efter mer än tio år med egen butik och hoppas att någon driver vidare i samma anda.",
+   "source": {
+    "title": "De säljer välkända smyckesbutiken, Barometern",
+    "url": "https://www.barometern.se/affarsliv/beskedet-de-saljer-valkanda-smyckesbutiken-i-kalmar/"
+   }
+  },
+  {
+   "text": "Baronens förvaltare sade i januari 2025 att intresset för att etablera sig i huset var bra, trots flera tomma lokaler.",
+   "source": {
+    "title": "Nya hyresgäster på väg in i Baronen, Barometern",
+    "url": "https://www.barometern.se/kalmar/nya-hyresgaster-pa-vag-in-i-baronen-finns-ett-bra-intresse/"
+   }
+  },
+  {
+   "text": "Boende som markerat Kalmar C som otryggt nämner oftast människor som stör ordningen.",
+   "source": {
+    "title": "Lokal trygghetsundersökning medborgare Kalmar kommun",
+    "url": "https://kalmar.se/download/18.72c7321c19b2bd18968d428b/1770217007064/Resultatrapport%20trygghet%20medborgare%202025%20Kalmar%20kommun%202026-01-21.pdf"
+   }
+  }
+ ],
+ "gaps": [
+  "Sökverktyget nådde sin resultatgräns efter första omgången. Sökningen är därför inte uttömd, och den om historia gav inga träffar alls.",
+  "Belagd äldre historia saknas: stadens flytt till Kvarnholmen, ringmuren, domkyrkan och Stortorget.",
+  "Besökare per dag på Kvarnholmen och i Baronen saknas. Därför är visitors null.",
+  "Omsättning för Kvarnholmen saknas. Cityindex 2024 finns omnämnt men siffrorna hittades inte.",
+  "Antal arbetande och studerande på Kvarnholmen saknas.",
+  "Boende inom 850 meter och aktuell åldersfördelning saknas. Bara stadsdels- och valdistriktssiffror hittades.",
+  "Folkmängden i kommunen och omlandet hittades inte i underlaget.",
+  "Tågresande på Kalmar C och färsk statistik per busshållplats saknas.",
+  "Färdmedelsfördelning för besökare i centrum saknas.",
+  "Totalt antal parkeringsplatser, beläggning och privata garagetaxor saknas.",
+  "Avstånd till Giraffen, Hansa City och Ikea hittades inte i källorna. Därför är km null.",
+  "Övriga stora fastighetsägare på Kvarnholmen är inte kartlagda.",
+  "Vilka som flyttat in i Baronen efter januari 2025 och i Kappahls lokal är inte bekräftat.",
+  "Källorna är lästa som sökutdrag, inte i sin helhet."
+ ]
+}

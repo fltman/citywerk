@@ -1,0 +1,300 @@
+[
+ {
+  "title": "Badet flyttar ut på torget",
+  "why": "Simhallen, som hade omkring 650 000 besök om året, är stängd utan öppningsdatum. En bastu med varma pooler på torget fyller en del av tomrummet och tänder platsen just de timmar då den är tom i dag. De som badat klart är hungriga.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "bastu-1q8nv0",
+     "kind": "bastu",
+     "name": "Torgbastun",
+     "x": -39,
+     "y": -112,
+     "node": 7146,
+     "house": -1,
+     "hours": [
+      [
+       15,
+       22
+      ],
+      [
+       15,
+       23
+      ],
+      [
+       10,
+       23
+      ],
+      [
+       10,
+       21
+      ]
+     ]
+    },
+    {
+     "id": "ljusrum-1q8nw2",
+     "kind": "ljusrum",
+     "name": "Ångan och ljuset",
+     "x": -39,
+     "y": -112,
+     "node": 7146,
+     "house": -1
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1q8nv1",
+     "a": "bastu-1q8nv0",
+     "ap": "ut",
+     "b": "baron",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-1q8nw3",
+     "a": "bastu-1q8nv0",
+     "ap": "oppet",
+     "b": "pallas",
+     "bp": "tid",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Långbordet vid tunnelbanan",
+  "why": "Ungefär 9 500 går på tunnelbanan här en vintervardag, och 1957 var var tredje kund på väg hem från jobbet. Ett långbord med en enda rätt vid uppgången gör hemresan till en middag, och Trappan har sin föreställning runt hörnet.",
+  "patch": {
+   "set": {
+    "trappan": {
+     "hours": [
+      [
+       18,
+       22
+      ],
+      [
+       18,
+       23
+      ],
+      [
+       13,
+       23
+      ],
+      [
+       13,
+       20
+      ]
+     ]
+    }
+   },
+   "add": [
+    {
+     "id": "matsal-1q8nw4",
+     "kind": "matsal",
+     "name": "Långbordet",
+     "x": -24,
+     "y": -20,
+     "node": 7376,
+     "house": 33,
+     "hours": [
+      [
+       16,
+       21
+      ],
+      [
+       16,
+       22
+      ],
+      [
+       12,
+       21
+      ],
+      [
+       12,
+       20
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1q8nx5",
+     "a": "vallingby",
+     "ap": "ut",
+     "b": "matsal-1q8nw4",
+     "bp": "in",
+     "amt": 1.2
+    },
+    {
+     "id": "k-1q8nx6",
+     "a": "matsal-1q8nw4",
+     "ap": "ut",
+     "b": "trappan",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Garaget byter skift",
+  "why": "De övre och nedre garageplanen blir sällan fulla, och bakluckeloppis har redan provats där. Ett plan kan vara fyra saker på en dag: verkstad på morgonen, plats för skolan på eftermiddagen, sedan spel och dans under taket där inga grannar störs.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "skift-1q8ny7",
+     "kind": "skift",
+     "name": "Plan −2",
+     "x": 187,
+     "y": -32,
+     "node": 6189,
+     "house": 858,
+     "hours": [
+      [
+       9,
+       23
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       9,
+       25
+      ],
+      [
+       9,
+       21
+      ]
+     ],
+     "steps": [
+      "verkstad",
+      "traning",
+      "spel",
+      "dansgolv"
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1q8ny8",
+     "a": "vallingby-bibliotek",
+     "ap": "ut",
+     "b": "skift-1q8ny7",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-1q8nz9",
+     "a": "skift-1q8ny7",
+     "ap": "ut",
+     "b": "mcdonald-s",
+     "bp": "in",
+     "amt": 0.8
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Filmen håller öppet i passagen",
+  "why": "Fontänens fyra salonger ligger mitt i centrumet, men när filmen är slut är kaféerna stängda. Låt bion styra: så länge projektorn går är det öppet runt omkring, och biljetten räcker till en kaffe.",
+  "patch": {
+   "set": {},
+   "add": [],
+   "cables": [
+    {
+     "id": "k-1q8nza",
+     "a": "filmstaden-vallingby",
+     "ap": "oppet",
+     "b": "pallas",
+     "bp": "tid",
+     "amt": 1
+    },
+    {
+     "id": "k-1q8nzb",
+     "a": "filmstaden-vallingby",
+     "ap": "ut",
+     "b": "pallas",
+     "bp": "in",
+     "amt": 1.2
+    },
+    {
+     "id": "k-1q8nzc",
+     "a": "filmstaden-vallingby",
+     "ap": "oppet",
+     "b": "vallingby-bibliotek",
+     "bp": "tid",
+     "amt": 1
+    },
+    {
+     "id": "k-1q8nzd",
+     "a": "vallingby-bibliotek",
+     "ap": "ut",
+     "b": "filmstaden-vallingby",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "1954 tänds i skymningen",
+  "why": "Nostalgimiljöerna från 1952–1979 står bakom glas i passagerna, och platsen är riksintresse. När solen går ner öppnas de, ljuset leder från torget och de som gått klart bjuds in till bords. Ju mörkare månad, desto längre utställning.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "skymning-1q8o0e",
+     "kind": "skymning",
+     "name": "Skymning",
+     "x": 0,
+     "y": 0,
+     "node": 7958,
+     "house": 33
+    },
+    {
+     "id": "ljusrum-1q8o0g",
+     "kind": "ljusrum",
+     "name": "Ljusstråket 1954",
+     "x": 110,
+     "y": -154,
+     "node": 5062,
+     "house": -1
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1q8o0f",
+     "a": "skymning-1q8o0e",
+     "ap": "oppet",
+     "b": "nostalgimuseum",
+     "bp": "tid",
+     "amt": 1
+    },
+    {
+     "id": "k-1q8o0h",
+     "a": "nostalgimuseum",
+     "ap": "ut",
+     "b": "grekiska-kolgrillsbaren",
+     "bp": "in",
+     "amt": 1.2
+    },
+    {
+     "id": "k-1q8o1i",
+     "a": "ljusrum-1q8o0g",
+     "ap": "ut",
+     "b": "nostalgimuseum",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ }
+]

@@ -1,0 +1,96 @@
+{
+ "residents": 5000,
+ "ages": {
+  "unga": 0.18,
+  "vuxna": 0.44,
+  "familjer": 0.14,
+  "seniorer": 0.24
+ },
+ "workers": 5000,
+ "outside": 65000,
+ "arrive": {
+  "station": 0.08,
+  "buss": 0.27,
+  "bil": 0.65
+ },
+ "stops": 2.2,
+ "fee": 14,
+ "commute": 0.5,
+ "modules": {
+  "rizzo": {
+   "off": true
+  },
+  "elgiganten": {
+   "off": true
+  },
+  "gina-tricot": {
+   "off": true
+  },
+  "kappahl": {
+   "off": true
+  }
+ },
+ "why": {
+  "residents": {
+   "kind": "antaget",
+   "text": "Valdistriktet Kvarnholmen hade 1 991 invånare 2022, men radien 850 meter når även grannområden. Kartans 416 000 m² med antagna 70 procent bostäder och 55 m² per person ger cirka 5 300, avrundat nedåt till 5 000. Osäkert.",
+   "facts": [
+    "folk-2022",
+    "folk-2017",
+    "rostberattigade-2026"
+   ]
+  },
+  "ages": {
+   "kind": "antaget",
+   "text": "Ingen åldersstatistik hittades. Fördelningen antar få barnfamiljer och många vuxna utan barn, som i en typisk stadskärna med universitet.",
+   "facts": [
+    "sysselsatta-2022"
+   ]
+  },
+  "workers": {
+   "kind": "antaget",
+   "text": "Ingen siffra för arbetsplatser hittades. 5 000 är en ren uppskattning utifrån kartans många butiker, kontor, banker, vård och skolor. Bör ersättas med SCB:s dagbefolkning.",
+   "facts": []
+  },
+  "outside": {
+   "kind": "antaget",
+   "text": "Grov uppskattning av boende i kommunen och närmaste omland utöver radien. Ingen folkmängd för omlandet hittades, så talet saknar källa.",
+   "facts": []
+  },
+  "arrive": {
+   "kind": "antaget",
+   "text": "Ingen resvaneundersökning hittades. Bussens andel sattes relativt högt eftersom Kalmar C är stadsbussarnas knutpunkt. Bilen antas dominera i omlandet och tågandelen är en gissning.",
+   "facts": [
+    "buss-kalmarc-dag",
+    "terminal-2018"
+   ]
+  },
+  "stops": {
+   "kind": "antaget",
+   "text": "Mallens värde behållet. Ingen mätning av antal ärenden per besök hittades.",
+   "facts": []
+  },
+  "fee": {
+   "kind": "påstått",
+   "text": "Kommunens högre timtaxa på Kvarnholmen, vardagar 9–18. Grön och orange zon samt KK3 kostar 7 kr, och röd zon är gratis i 1 timme. Efter 18 och på helger bör avgiften vara 0.",
+   "facts": [
+    "p-taxa-hog",
+    "p-taxa-lag",
+    "p-slut",
+    "p-roda"
+   ]
+  },
+  "commute": {
+   "kind": "antaget",
+   "text": "Mallens värde behållet. Ingen pendlingsstatistik för området hittades.",
+   "facts": []
+  },
+  "modules": {
+   "kind": "påstått",
+   "text": "Barometern uppger att Rizzo och Elgiganten lämnat Baronen och att Gina Tricot stänger 19 januari 2025. Kappahls stängning på Storgatan meddelades i oktober 2025 som nära förestående. Att den genomförts är inte bekräftat.",
+   "facts": [
+    "vakans-2024"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1032 @@
+{
+ "slug": "vallingby",
+ "name": "Vällingby",
+ "subtitle": "ABC-stadens skyltfönster: skyddat skal, trogna vardagskunder och tysta kvällar",
+ "center": [
+  59.3632,
+  17.8722
+ ],
+ "updated": "2026-12-23",
+ "summary": "Vällingby centrum lever, men på en lägre nivå än förr: ägaren uppger över 7 miljoner besök om året mot ca 11 miljoner 2015. Sedan 2022 äger Urban Partners (Nrep) handeln, medan staden har kvar torget, tunnelbanehuset, Trappan, biblioteket och biografen. Utbudet rör sig från mode mot mat, vård, träning och lågpris. Sim- och idrottshallen, som hade ca 650 000 besök om året, är stängd utan nytt öppningsdatum. Skalet är kulturskyddat, så det som går att vrida på är tider, innehåll, stråk och samarbete.",
+ "facts": [
+  {
+   "id": "befolkning-vallingby",
+   "topic": "befolkning",
+   "label": "Invånare i stadsdelen Vällingby",
+   "value": 8640,
+   "unit": "personer",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "31 dec 2025. Nästan oförändrat sedan 2016 (8 586). Prognos 8 491 år 2030 och 9 452 år 2035.",
+   "source": {
+    "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+   }
+  },
+  {
+   "id": "befolkning-gangavstand",
+   "topic": "befolkning",
+   "label": "Invånare i Vällingby, Råcksta och Grimsta",
+   "value": 23565,
+   "unit": "personer",
+   "year": 2025,
+   "kind": "härlett",
+   "note": "8 640 + 10 301 + 4 624 ur stadens tre områdesfaktablad. Samma tre stadsdelar som 1957 års studie kallar Vällingbyområdet.",
+   "source": {
+    "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+   }
+  },
+  {
+   "id": "befolkning-stadsdelsomrade",
+   "topic": "befolkning",
+   "label": "Invånare i Hässelby-Vällingby",
+   "value": 76401,
+   "unit": "personer",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "31 dec 2025. Prognos 76 544 år 2030, alltså ingen tillväxt att räkna med.",
+   "source": {
+    "title": "Områdesfakta Hässelby-Vällingby stadsdelsområde, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/hasselby-vallingby-stadsdelsomrade.pdf"
+   }
+  },
+  {
+   "id": "andel-66-plus",
+   "topic": "befolkning",
+   "label": "Andel 66 år eller äldre i Vällingby",
+   "value": 16.3,
+   "unit": "%",
+   "year": 2025,
+   "kind": "härlett",
+   "note": "1 412 av 8 640. Andelen 0-19 år är 22,7 %.",
+   "source": {
+    "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+   }
+  },
+  {
+   "id": "personer-per-hushall",
+   "topic": "befolkning",
+   "label": "Personer per hushåll i Vällingby",
+   "value": 2,
+   "unit": "personer",
+   "year": 2025,
+   "kind": "härlett",
+   "note": "8 640 invånare delat med 4 243 hushåll.",
+   "source": {
+    "title": "Personbilar 2025, Stockholms stad",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/personbilar-2025.pdf"
+   }
+  },
+  {
+   "id": "dagbefolkning-vallingby",
+   "topic": "befolkning",
+   "label": "Arbetande i stadsdelen Vällingby",
+   "value": 2438,
+   "unit": "personer",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "Varav handel 506, vård 461, företagstjänster 436, hotell och restaurang 149.",
+   "source": {
+    "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+   }
+  },
+  {
+   "id": "inkomst-vallingby",
+   "topic": "ekonomi",
+   "label": "Medelinkomst 20-65 år i Vällingby",
+   "value": 408100,
+   "unit": "kr/år",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "Hela staden 536 900. Grimsta 343 000, Råcksta 429 400.",
+   "source": {
+    "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+   }
+  },
+  {
+   "id": "inkomst-nalsta",
+   "topic": "ekonomi",
+   "label": "Medelinkomst 20-65 år i Nälsta",
+   "value": 581200,
+   "unit": "kr/år",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "Villaområdena ligger högt: Kälvesta 528 900, Hässelby villastad 527 700.",
+   "source": {
+    "title": "Områdesfakta Nälsta, Stockholms stad/SCB",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/nalsta.pdf"
+   }
+  },
+  {
+   "id": "omsattning-centrum",
+   "topic": "ekonomi",
+   "label": "Centrumets omsättning",
+   "value": 1700,
+   "unit": "mnkr/år",
+   "year": 2016,
+   "kind": "påstått",
+   "note": "Cirka, inklusive moms, uppgift från dåvarande ägaren. Senaste siffran som gick att belägga.",
+   "source": {
+    "title": "Svenska Bostäder, årsredovisning 2016",
+    "url": "https://www.svenskabostader.se/globalassets/om-oss/ekonomi/arsredovisning-2016.pdf"
+   }
+  },
+  {
+   "id": "omsattning-per-besok",
+   "topic": "ekonomi",
+   "label": "Omsättning per besök",
+   "value": 145,
+   "unit": "kr",
+   "year": 2015,
+   "kind": "härlett",
+   "note": "Drygt 1,6 mdr kr delat med ca 11 miljoner besök. Bromma Blocks blir på samma sätt ca 315 kr (2,2 mdr / 7 milj, 2018).",
+   "source": {
+    "title": "Nu öppnar Stadsteatern i Vällingby City, Mynewsdesk 2015",
+    "url": "https://www.mynewsdesk.com/se/vallingbycentrum/pressreleases/nu-oeppnar-stadsteatern-i-vaellingby-city-1323427"
+   }
+  },
+  {
+   "id": "pastigande-tbana-2022",
+   "topic": "resande",
+   "label": "Påstigande Vällingby T-bana, vintervardag",
+   "value": 9500,
+   "unit": "påstigande/dygn",
+   "year": 2022,
+   "kind": "uppmätt",
+   "note": "Senaste publicerade räkningen. Råcksta 4 100, Hässelby gård 4 600, Brommaplan 9 500, Kista 12 000.",
+   "source": {
+    "title": "Fakta om SL och länet 2022, Region Stockholm (s. 33)",
+    "url": "https://www.regionstockholm.se/495b8a/contentassets/d393cbd34cdc4b3485b7ae0538f48f42/fakta-om-sl-och-lanet-2022.pdf"
+   }
+  },
+  {
+   "id": "pastigande-tbana-2021",
+   "topic": "resande",
+   "label": "Påstigande Vällingby T-bana, vintervardag",
+   "value": 8200,
+   "unit": "påstigande/dygn",
+   "year": 2021,
+   "kind": "uppmätt",
+   "note": "Pandemiår.",
+   "source": {
+    "title": "Fakta om SL och länet 2021, Region Stockholm (s. 33)",
+    "url": "https://www.regionstockholm.se/495b8b/contentassets/654bc6f30ecd466a9bdd145297d82e6e/fakta-om-sl-och-lanet-2021.pdf"
+   }
+  },
+  {
+   "id": "pastigande-tbana-2019",
+   "topic": "resande",
+   "label": "Påstigande Vällingby T-bana, vintervardag",
+   "value": 12250,
+   "unit": "påstigande/dygn",
+   "year": 2019,
+   "kind": "uppmätt",
+   "note": "SL-siffra återgiven via Wikipedia, originalrapporten ej öppnad. Nivån 2022 är 22 % lägre.",
+   "source": {
+    "title": "Vällingby metro station, Wikipedia (återger SL 2019)",
+    "url": "https://en.wikipedia.org/wiki/V%C3%A4llingby_metro_station"
+   }
+  },
+  {
+   "id": "busslinjer",
+   "topic": "resande",
+   "label": "Busslinjer med avgång från Vällingby",
+   "value": 9,
+   "unit": "linjer",
+   "year": 2026,
+   "kind": "härlett",
+   "note": "115, 116, 118, 158, 179, 518, 541, 543 och nattlinje 198. Avläst 23 dec 2026, linjer som inte går den dagen kan saknas.",
+   "source": {
+    "title": "SL:s öppna avgångsdata, Vällingby (23 dec 2026)",
+    "url": "https://transport.integration.sl.se/v1/sites/9103/departures"
+   }
+  },
+  {
+   "id": "hushall-med-bil-vallingby",
+   "topic": "resande",
+   "label": "Hushåll med bil i Vällingby",
+   "value": 40,
+   "unit": "%",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "1 709 av 4 243 hushåll. Råcksta 40 %, Grimsta 37 %, Hässelby gård 36 %.",
+   "source": {
+    "title": "Personbilar 2025, Stockholms stad",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/personbilar-2025.pdf"
+   }
+  },
+  {
+   "id": "hushall-med-bil-kalvesta",
+   "topic": "resande",
+   "label": "Hushåll med bil i Kälvesta",
+   "value": 85,
+   "unit": "%",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "Nälsta 80 %, Hässelby villastad 77 %, Vinsta 66 %.",
+   "source": {
+    "title": "Personbilar 2025, Stockholms stad",
+    "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/personbilar-2025.pdf"
+   }
+  },
+  {
+   "id": "fardsatt-gang-1957",
+   "topic": "resande",
+   "label": "Andel kundbesök till fots",
+   "value": 36,
+   "unit": "%",
+   "year": 1957,
+   "kind": "uppmätt",
+   "note": "Bil 30 %, T-bana 27 %, cykel och moped 7 %. Enda lokala färdmedelsfördelningen som hittats. Då gick ingen buss ända fram till centrum.",
+   "source": {
+    "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+    "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+   }
+  },
+  {
+   "id": "p-platser",
+   "topic": "parkering",
+   "label": "Parkeringsplatser totalt",
+   "value": 2000,
+   "unit": "platser",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Källorna skiljer sig: 2 000 och 2 100 på centrumets egna sidor, ca 1 800 i försäljningsärendet 2022.",
+   "source": {
+    "title": "Om Vällingby centrum, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/om-vallingby-centrum/"
+   }
+  },
+  {
+   "id": "p-besoksplatser-garage",
+   "topic": "parkering",
+   "label": "Besöksplatser i de två garagen",
+   "value": 1354,
+   "unit": "platser",
+   "year": 2021,
+   "kind": "härlett",
+   "note": "Åregaraget 724 + Solursgaraget 630. Infartsplanet är välbelagt, övriga plan normalt inte fulla.",
+   "source": {
+    "title": "Parkerings- och mobilitetsutredning, Trivector 2 juni 2021",
+    "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/skonhetsradets-delegerade-i-plan-och-bygglovsarenden-naturvardsarenden-samt-kulturvardsarenden/mote-2021-08-16/protocol/parkerings-och-mobilitetsutredningpdf?downloadMode=open"
+   }
+  },
+  {
+   "id": "fri-parkering",
+   "topic": "parkering",
+   "label": "Fri parkering i garage",
+   "value": 3,
+   "unit": "timmar/dag",
+   "year": 2026,
+   "kind": "uppmätt",
+   "note": "Var 4 timmar 2021. Utomhus och på tak 1 timme. Därefter 20 kr per påbörjad halvtimme, högst 250 kr/dygn. Garagen är öppna 06-24.",
+   "source": {
+    "title": "Parkering, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/om-vallingby-centrum/parkering/"
+   }
+  },
+  {
+   "id": "besok-per-ar",
+   "topic": "centrum",
+   "label": "Besök i centrumet per år",
+   "value": 7000000,
+   "unit": "besök/år",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "\"Över 7 miljoner\", odaterad uppgift läst dec 2026. Mätmetod anges inte.",
+   "source": {
+    "title": "Kontorslokaler, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/kontorslokaler/"
+   }
+  },
+  {
+   "id": "besok-per-dag",
+   "topic": "centrum",
+   "label": "Besök per genomsnittsdag",
+   "value": 19200,
+   "unit": "besök/dag",
+   "year": 2026,
+   "kind": "härlett",
+   "note": "7 miljoner delat med 365. Lika osäkert som årssiffran.",
+   "source": {
+    "title": "Kontorslokaler, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/kontorslokaler/"
+   }
+  },
+  {
+   "id": "besok-per-ar-2015",
+   "topic": "centrum",
+   "label": "Besök i centrumet per år",
+   "value": 11000000,
+   "unit": "besök/år",
+   "year": 2015,
+   "kind": "påstått",
+   "note": "Cirka. 9 miljoner uppgavs för 2010 och ca 10 för 2014. Nivån nu är 36 % lägre än 2015, om mätningarna går att jämföra.",
+   "source": {
+    "title": "Nu öppnar Stadsteatern i Vällingby City, Mynewsdesk 2015",
+    "url": "https://www.mynewsdesk.com/se/vallingbycentrum/pressreleases/nu-oeppnar-stadsteatern-i-vaellingby-city-1323427"
+   }
+  },
+  {
+   "id": "antal-butiker",
+   "topic": "centrum",
+   "label": "Butiker, restauranger och kaféer",
+   "value": 120,
+   "unit": "verksamheter",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Ca 75 butiker och 21 matställen gick att räkna på centrumets listor. Försäljningsärendet 2022 anger ca 90 butiker, en artikel från 2011 anger 160.",
+   "source": {
+    "title": "Om Vällingby centrum, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/om-vallingby-centrum/"
+   }
+  },
+  {
+   "id": "butiksyta",
+   "topic": "centrum",
+   "label": "Butiksyta",
+   "value": 50000,
+   "unit": "kvm",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Plus 7 000 kvm service och 11 000 kvm kontor. 2022 angavs 43 000 kvm handel, 5 000 restaurang och 20 000 kontor.",
+   "source": {
+    "title": "Om Vällingby centrum, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/om-vallingby-centrum/"
+   }
+  },
+  {
+   "id": "oppettimmar-vecka",
+   "topic": "centrum",
+   "label": "Centrumets öppettimmar per vecka",
+   "value": 65,
+   "unit": "timmar",
+   "year": 2026,
+   "kind": "härlett",
+   "note": "Mån-fre 10-20, lör 10-18, sön 11-18. Hemköp öppnar 07, och Hemköp, Coop och Willys stänger 22.",
+   "source": {
+    "title": "Öppettider, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/oppettider/"
+   }
+  },
+  {
+   "id": "kvallstimmar-med-tryck",
+   "topic": "centrum",
+   "label": "Timmar efter kl 18 över lägsta besöksnivån",
+   "value": 0,
+   "unit": "timmar/vecka",
+   "year": 2020,
+   "kind": "härlett",
+   "note": "Ur centrumets eget besöksschema i tre nivåer, från pandemin. Topparna är tors 15-17, fre 14-17 och lör 12-16.",
+   "source": {
+    "title": "Planera ditt besök hos oss, vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/2020/11/30/planera-ditt-besok-hos-oss/"
+   }
+  },
+  {
+   "id": "besok-simhall",
+   "topic": "centrum",
+   "label": "Besök i simhallen före stängning",
+   "value": 200000,
+   "unit": "besök/år",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Cirka. Hallen är stängd för renovering. Årtalet är sidans uppdatering, mätåret anges inte.",
+   "source": {
+    "title": "Renovering av Vällingby sim- och idrottshall, Stockholm växer",
+    "url": "https://vaxer.stockholm/projekt/vallingby/renovering-av-vallingby-sim--och-idrottshall/"
+   }
+  },
+  {
+   "id": "besok-idrottshallar",
+   "topic": "centrum",
+   "label": "Besök i idrottshallarna före stängning",
+   "value": 450000,
+   "unit": "besök/år",
+   "year": 2026,
+   "kind": "påstått",
+   "note": "Cirka. Samma byggnad som simhallen. Mätåret anges inte.",
+   "source": {
+    "title": "Renovering av Vällingby sim- och idrottshall, Stockholm växer",
+    "url": "https://vaxer.stockholm/projekt/vallingby/renovering-av-vallingby-sim--och-idrottshall/"
+   }
+  },
+  {
+   "id": "besok-kulturhuset",
+   "topic": "centrum",
+   "label": "Besök på Kulturhuset Stadsteaterns föreställningar i Vällingby",
+   "value": 7607,
+   "unit": "besök/år",
+   "year": 2024,
+   "kind": "uppmätt",
+   "note": "115 föreställningar, i snitt 66 per gång. Budget 2026: 171 föreställningar och 64 % beläggning.",
+   "source": {
+    "title": "Kulturhuset Stadsteatern, årsberättelse 2024",
+    "url": "https://kulturhusetstadsteatern.se/sites/default/files/2025-04/A%CC%8Arsbera%CC%88ttelse_2024.pdf"
+   }
+  },
+  {
+   "id": "besoksfrekvens-nara-1957",
+   "topic": "historia",
+   "label": "Butiksbesök per 100 invånare och vecka inom 250 m",
+   "value": 430,
+   "unit": "butiksbesök",
+   "year": 1957,
+   "kind": "uppmätt",
+   "note": "Avståndskurva: 250-600 m 270, 600-1 000 m 150, 1-4 km 80, 4-8 km ca 10, längre bort under 1. En person som går in i två butiker räknas två gånger.",
+   "source": {
+    "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+    "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+   }
+  },
+  {
+   "id": "andel-inom-4-km-1957",
+   "topic": "historia",
+   "label": "Kunder som bodde inom ca 4 km",
+   "value": 80,
+   "unit": "%",
+   "year": 1957,
+   "kind": "uppmätt",
+   "note": "Cirka. Räknat på dem som inte arbetade i centrumet: 45 % från Vällingbyområdet, 20 % Hässelby, 10 % Blackeberg-Ängby.",
+   "source": {
+    "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+    "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+   }
+  },
+  {
+   "id": "kvallstopp-1957",
+   "topic": "historia",
+   "label": "Vardagsbesök som skedde kl 17-18",
+   "value": 15,
+   "unit": "%",
+   "year": 1957,
+   "kind": "uppmätt",
+   "note": "Då var sista timmen veckans starkaste. 70 % av kunderna kl 16-18 förvärvsarbetade och 33 % var på väg hem.",
+   "source": {
+    "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+    "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+   }
+  },
+  {
+   "id": "invigning-besokare",
+   "topic": "historia",
+   "label": "Besökare på invigningsdagen 14 nov 1954",
+   "value": 75000,
+   "unit": "personer",
+   "year": 1954,
+   "kind": "påstått",
+   "note": "Centrumets uppgift. Kihlberg (2012) anger upp till 100 000.",
+   "source": {
+    "title": "Aktuellt (historik), vallingbycentrum.se",
+    "url": "https://vallingbycentrum.se/aktuellt/page/4"
+   }
+  },
+  {
+   "id": "trygg-sen-kvall",
+   "topic": "trygghet",
+   "label": "Känner sig ganska eller mycket trygga sent på kvällen",
+   "value": 58,
+   "unit": "%",
+   "year": 2025,
+   "kind": "uppmätt",
+   "note": "Hela stadsdelsområdet, 451 svar jan-sep 2025. 81 % av de svarande var över 40, så unga är underrepresenterade.",
+   "source": {
+    "title": "Lägesbild 2025, stadsdelsförvaltningen och lokalpolisområde Vällingby",
+    "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/hasselby-vallingby-stadsdelsnamnd/mote-2025-12-18/agenda/6-lagesbild-2025-samverkansoverenskommelse-mellan-hasselby-vallingby-sdf-och-lokalpolisomrade-vallingbypdf?downloadMode=open"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1952,
+   "text": "Tunnelbanestationen öppnar provisoriskt den 26 oktober. Den permanenta öppnar i april 1954.",
+   "source": {
+    "title": "Vällingby metro station, Wikipedia (återger SL 2019)",
+    "url": "https://en.wikipedia.org/wiki/V%C3%A4llingby_metro_station"
+   }
+  },
+  {
+   "year": 1954,
+   "text": "Centrumet invigs söndagen den 14 november med ca 40 butiker. Folkmassan uppges till mellan 75 000 och 100 000.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 1956,
+   "text": "Biografen Fontänen öppnar.",
+   "source": {
+    "title": "Staden säljer inte klassiska kulturhusen, Fastighetsvärlden 16 juni 2020",
+    "url": "https://www.fastighetsvarlden.se/notiser/staden-saljer-inte-klassiska-kulturhusen/"
+   }
+  },
+  {
+   "year": 1957,
+   "text": "En intervjustudie räknar till 150 000 butiksbesök på en majvecka. Drygt vart tredje görs till fots.",
+   "source": {
+    "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+    "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 1959,
+   "text": "Stadsdelens folkmängd toppar på 11 438 personer. 1988 är den nere i 5 750.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 1987,
+   "text": "Vällingby blir riksintresse för kulturmiljövården.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 2001,
+   "text": "Fontänen blir byggnadsminne.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 2008,
+   "text": "Återinvigning i mars som Vällingby City efter ombyggnad för nära 3 mdr kr. Butikerna går från 71 till 140.",
+   "source": {
+    "title": "Kihlberg: Vällingby, PM, KTH",
+    "url": "https://www.kth.se/polopoly_fs/1.176689.1550154423!/Menu/general/column-content/attachment/V%C3%A4llingby,%20pm.pdf"
+   }
+  },
+  {
+   "year": 2012,
+   "text": "Forskaren Johan Kihlberg noterar tomma butiksytor och att Kfem inte nått den omsättning man räknat med.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  },
+  {
+   "year": 2015,
+   "text": "Stadsteatern öppnar i centrumet. Ägaren uppger ca 11 miljoner besök om året.",
+   "source": {
+    "title": "Nu öppnar Stadsteatern i Vällingby City, Mynewsdesk 2015",
+    "url": "https://www.mynewsdesk.com/se/vallingbycentrum/pressreleases/nu-oeppnar-stadsteatern-i-vaellingby-city-1323427"
+   }
+  },
+  {
+   "year": 2022,
+   "text": "Svenska Bostäder säljer till Nrep för 1,68 mdr kr. Tidigare investeringar hade lett till stora nedskrivningar.",
+   "source": {
+    "title": "Försäljning av Vällingby centrum, Svenska Bostäders styrelse 28 apr 2022",
+    "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/svenska-bostader-ab/mote-2022-04-28/agenda/forsaljning-av-vallingby-centrum-inkl-bilagorpdf?downloadMode=open"
+   }
+  },
+  {
+   "year": 2024,
+   "text": "Willys tar över en butik på 3 700 kvm och öppnar i oktober.",
+   "source": {
+    "title": "Willys förvärvar Frifräsarens butik, Dagligvarunytt 8 maj 2024",
+    "url": "https://www.dagligvarunytt.se/i-butik/etablering/willys-forvarvar-frifrasarens-butik-vaxer-i-stockholmsomradet/"
+   }
+  },
+  {
+   "year": 2025,
+   "text": "Detaljplanen för 117 hyresrätter vid Ångermannagatan får laga kraft i november.",
+   "source": {
+    "title": "Nya bostäder vid Ångermannagatan, Stockholm växer",
+    "url": "https://vaxer.stockholm/projekt/racksta/nya-bostader-vid-angermannagatan/"
+   }
+  },
+  {
+   "year": 2026,
+   "text": "Simhallsrenoveringen måste upphandlas på nytt. Staden kan inte säga när hallen öppnar.",
+   "source": {
+    "title": "Renovering av Vällingby sim- och idrottshall, Stockholm växer",
+    "url": "https://vaxer.stockholm/projekt/vallingby/renovering-av-vallingby-sim--och-idrottshall/"
+   }
+  }
+ ],
+ "tensions": [
+  {
+   "title": "Skyddat skal, rörligt innehåll",
+   "text": "Fasader och helhetsintryck får inte ändras, och kraven begränsar hur lokaler kan moderniseras. Den stora ombyggnaden 2008 löste inte lönsamheten. Hävstången ligger i tider, program och användning.",
+   "sources": [
+    {
+     "title": "Om Vällingby centrum, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/om-vallingby-centrum/"
+    },
+    {
+     "title": "Försäljning av Vällingby centrum, Svenska Bostäders styrelse 28 apr 2022",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/svenska-bostader-ab/mote-2022-04-28/agenda/forsaljning-av-vallingby-centrum-inkl-bilagorpdf?downloadMode=open"
+    }
+   ]
+  },
+  {
+   "title": "Två upptagningsområden med olika logik",
+   "text": "I flerbostadsområdena närmast har 37-40 % av hushållen bil och lägre inkomster. I villaområdena har 77-85 % bil och högre inkomster, och där är Bromma Blocks och Barkarby lätta alternativ. Fri parkering påverkar främst den andra gruppen.",
+   "sources": [
+    {
+     "title": "Personbilar 2025, Stockholms stad",
+     "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/socioekonomiska-faktablad/personbilar-2025.pdf"
+    },
+    {
+     "title": "Områdesfakta Vällingby, Stockholms stad/SCB",
+     "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/vallingby.pdf"
+    },
+    {
+     "title": "Områdesfakta Nälsta, Stockholms stad/SCB",
+     "url": "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/vasterort/hasselby-vallingby/nalsta.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Delat ägande",
+   "text": "Urban Partners har butikerna. Staden har torget, tunnelbanehuset, Trappan, biblioteket, fritidsgården och biografhuset. Kvällsliv kräver att båda håller öppet samtidigt.",
+   "sources": [
+    {
+     "title": "Försäljning av Vällingby centrum, Svenska Bostäders styrelse 28 apr 2022",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/svenska-bostader-ab/mote-2022-04-28/agenda/forsaljning-av-vallingby-centrum-inkl-bilagorpdf?downloadMode=open"
+    },
+    {
+     "title": "Stockholms stad säljer Vällingby centrum, pressmeddelande 28 apr 2022",
+     "url": "https://via.tt.se/pressmeddelande/3321399/stockholms-stad-saljer-vallingby-centrum?publisherId=3236439"
+    },
+    {
+     "title": "Urban Partners om förvärvet av Vällingby centrum",
+     "url": "https://urban.partners/news/urban-partners-takes-the-historic-commercial-centre-of-sweden-s-first-abc-city-into-private-ownership-with-the-acquisition-of-vaellingby-centrum"
+    }
+   ]
+  },
+  {
+   "title": "Kvällen finns men används inte",
+   "text": "Matbutiker till 22, garage till 24, tunnelbana, bio och scen finns redan. Ändå ligger ingen timme efter 18 över lägsta nivån i centrumets eget schema. 1957 var 17-18 vardagens starkaste timme, men butikerna stängde då i regel 18.",
+   "sources": [
+    {
+     "title": "Planera ditt besök hos oss, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/2020/11/30/planera-ditt-besok-hos-oss/"
+    },
+    {
+     "title": "Öppettider, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/oppettider/"
+    },
+    {
+     "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+     "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Flöde som både tillgång och risk",
+   "text": "Polis och stadsdel beskriver knutpunkten som en orsak till fler brott och en öppen drogscen, men ser en förbättring. Vällingby centrum blir prioriterad plats från 2026.",
+   "sources": [
+    {
+     "title": "Lägesbild 2025, stadsdelsförvaltningen och lokalpolisområde Vällingby",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/hasselby-vallingby-stadsdelsnamnd/mote-2025-12-18/agenda/6-lagesbild-2025-samverkansoverenskommelse-mellan-hasselby-vallingby-sdf-och-lokalpolisomrade-vallingbypdf?downloadMode=open"
+    }
+   ]
+  },
+  {
+   "title": "Regioncentrum eller vardagsnav",
+   "text": "2008 satsade man på mode och design. Nu fylls lokalerna av mat, gym, vård, hobby och matbutik för låginkomsttagare. Kihlberg undrade redan 2012 om ett mindre men starkt vardagscentrum vore bättre.",
+   "sources": [
+    {
+     "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+     "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+    },
+    {
+     "title": "Nya avtal för Nrep i Vällingby centrum, Lokalnytt 2024",
+     "url": "https://www.lokalnytt.se/artiklar/3879/nya-avtal-for-nrep-i-vallingby-centrum"
+    },
+    {
+     "title": "Urban Partners hyr ut till Panduro, Fastighetsvärlden 26 aug 2026",
+     "url": "https://www.fastighetsvarlden.se/notiser/urban-partners-hyr-ut-till-panduro-i-vallingby-centrum/"
+    },
+    {
+     "title": "Butiker, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/butiker/"
+    },
+    {
+     "title": "Aktuellt, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/aktuellt/"
+    },
+    {
+     "title": "Cubus stänger fler butiker, Dagens Handel",
+     "url": "https://www.dagenshandel.se/article/view/1141309/cubus_stanger_fler_butiker_vallingby_centrum_nasta"
+    },
+    {
+     "title": "Krisande Thernlunds stänger butik, Market",
+     "url": "https://www.market.se/handelsplatser/handelsomraden/krisande-thernlunds-stanger-butik/"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "title": "Garagens övre och nedre plan",
+   "text": "Infartsplanen är välbelagda, men de andra planen blir normalt inte fulla annat än möjligen vid storhelger. Bakluckeloppis har redan testats på plan -2.",
+   "sources": [
+    {
+     "title": "Parkerings- och mobilitetsutredning, Trivector 2 juni 2021",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/skonhetsradets-delegerade-i-plan-och-bygglovsarenden-naturvardsarenden-samt-kulturvardsarenden/mote-2021-08-16/protocol/parkerings-och-mobilitetsutredningpdf?downloadMode=open"
+    },
+    {
+     "title": "Bakluckeloppis, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/bakluckeloppis/"
+    }
+   ]
+  },
+  {
+   "title": "Kvällen mellan 18 och 22",
+   "text": "Mat, transport och kultur är öppna, men restaurangerna och torget saknar ett gemensamt skäl att stanna. Ägaren sade 2022 att man vill ha liv fler timmar på dygnet.",
+   "sources": [
+    {
+     "title": "Stockholms stad säljer Vällingby centrum, pressmeddelande 28 apr 2022",
+     "url": "https://via.tt.se/pressmeddelande/3321399/stockholms-stad-saljer-vallingby-centrum?publisherId=3236439"
+    },
+    {
+     "title": "Öppettider, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/oppettider/"
+    },
+    {
+     "title": "Planera ditt besök hos oss, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/2020/11/30/planera-ditt-besok-hos-oss/"
+    }
+   ]
+  },
+  {
+   "title": "Fontänen och fyra salonger under mark",
+   "text": "50-talssalongen är byggnadsminne och ligger mitt i centrumet. Husets dagtimmar kan bära mer än film, men besökssiffror saknas.",
+   "sources": [
+    {
+     "title": "Filmstaden Vällingby, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/verksamheter/biograf-fontanen/"
+    },
+    {
+     "title": "Staden säljer inte klassiska kulturhusen, Fastighetsvärlden 16 juni 2020",
+     "url": "https://www.fastighetsvarlden.se/notiser/staden-saljer-inte-klassiska-kulturhusen/"
+    }
+   ]
+  },
+  {
+   "title": "Trappan och biblioteket",
+   "text": "Föreställningarna drar i snitt 66 personer. Biblioteket är öppet till 20 de flesta vardagar. Kopplingen till restaurangerna är outnyttjad.",
+   "sources": [
+    {
+     "title": "Kulturhuset Stadsteatern, årsberättelse 2024",
+     "url": "https://kulturhusetstadsteatern.se/sites/default/files/2025-04/A%CC%8Arsbera%CC%88ttelse_2024.pdf"
+    },
+    {
+     "title": "Vällingby bibliotek, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/verksamheter/bibliotek/"
+    }
+   ]
+  },
+  {
+   "title": "Berättelsen om ABC-staden",
+   "text": "Nostalgimiljöer från 1952-1979 finns bakom glas i passagerna. Platsen är riksintresse och känd utomlands, men det finns få skäl att resa hit för just det.",
+   "sources": [
+    {
+     "title": "Pressmeddelanden, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/pressmeddelanden/"
+    },
+    {
+     "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+     "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Tomma kontor",
+   "text": "Fyra lediga ytor på tillsammans ca 2 800-3 500 kvm annonseras. De kan ge lunchgäster, eller rymma föreningar och skapande verksamhet.",
+   "sources": [
+    {
+     "title": "Kontorslokaler, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/kontorslokaler/"
+    }
+   ]
+  },
+  {
+   "title": "Popup-ytor",
+   "text": "Galleri Palmen (100 kvm, helger) och inomhusrullskridskor på 300 kvm visar att korta format fungerar utan ombyggnad.",
+   "sources": [
+    {
+     "title": "Aktuellt, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/aktuellt/"
+    },
+    {
+     "title": "Pressmeddelanden, vallingbycentrum.se",
+     "url": "https://vallingbycentrum.se/pressmeddelanden/"
+    }
+   ]
+  },
+  {
+   "title": "Pendlarna på väg hem",
+   "text": "Ca 9 500 går på tunnelbanan här en vintervardag, och nio busslinjer möts. 1957 var var tredje kund kl 16-18 på väg hem från jobbet.",
+   "sources": [
+    {
+     "title": "Fakta om SL och länet 2022, Region Stockholm (s. 33)",
+     "url": "https://www.regionstockholm.se/495b8a/contentassets/d393cbd34cdc4b3485b7ae0538f48f42/fakta-om-sl-och-lanet-2022.pdf"
+    },
+    {
+     "title": "Persson: Kunderna i Vällingby (HHS, 1960)",
+     "url": "https://ex.hhs.se/dissertations/221617-FULLTEXT01.pdf"
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "title": "Firman 1, Ångermannagatan",
+   "text": "117 hyresrätter i 4-6 våningar ca 400 m från tunnelbanan, med lokaler i bottenplan och parkering i Åregaraget.",
+   "status": "Laga kraft 14 nov 2025. Ingen byggstart angiven.",
+   "sources": [
+    {
+     "title": "Nya bostäder vid Ångermannagatan, Stockholm växer",
+     "url": "https://vaxer.stockholm/projekt/racksta/nya-bostader-vid-angermannagatan/"
+    },
+    {
+     "title": "Detaljplan för Firman 1, kommunfullmäktige 16 juni 2025",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/kommunfullmaktige/mote-2025-06-16/agenda/r2-utl-detaljplan-for-firman-1-och-del-av-grimsta-12-i-stadsdelen-racksta-117-bostaderpdf?downloadMode=open"
+    }
+   ]
+  },
+  {
+   "title": "Sim- och idrottshallen",
+   "text": "Upprustning och ombyggnad intill tunnelbanan. Planen 2024 var tillträde tredje kvartalet 2028.",
+   "status": "Stängd. Ny upphandling, slutdatum okänt (feb 2026).",
+   "sources": [
+    {
+     "title": "Renovering av Vällingby sim- och idrottshall, Stockholm växer",
+     "url": "https://vaxer.stockholm/projekt/vallingby/renovering-av-vallingby-sim--och-idrottshall/"
+    },
+    {
+     "title": "Vällingby sim- och idrottshall, kommunstyrelsen 11 sep 2024",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/kommunstyrelsen/mote-2024-09-11/agenda/r2r5-utl-upprustning-och-ombyggnad-av-vallingby-sim-och-idrottshallpdf?downloadMode=open"
+    }
+   ]
+  },
+  {
+   "title": "Vinsta-Johannelund",
+   "text": "3 500-4 000 bostäder, 3 000 arbetsplatser och en ny bussterminal i Johannelund. Kan ge fler kunder men också flytta bussbyten.",
+   "status": "Program godkänt 25 maj 2023. Tidplan inte satt.",
+   "sources": [
+    {
+     "title": "Vinsta-Johannelund, Stockholm växer (uppdaterad 22 dec 2026)",
+     "url": "https://vaxer.stockholm/omraden/stadsutvecklingsomraden/vinsta-johannelund/"
+    }
+   ]
+  },
+  {
+   "title": "Vällingby parkstad, Råcksta",
+   "text": "Ca 1 200 lägenheter och ett hundratal stadsradhus vid Vattenfalls tidigare huvudkontor.",
+   "status": "Försenat. Väntas klart i slutet av 2026 enligt Wikipedia.",
+   "sources": [
+    {
+     "title": "Vällingby parkstad, Wikipedia",
+     "url": "https://sv.wikipedia.org/wiki/V%C3%A4llingby_parkstad"
+    }
+   ]
+  },
+  {
+   "title": "Springbrunnen 1, Hässelby gård",
+   "text": "68 lägenheter en bit längre ut på tunnelbanelinjen.",
+   "status": "Granskning 17 dec 2025-3 feb 2026.",
+   "sources": [
+    {
+     "title": "Yttrande plangranskning Springbrunnen 1, stadsdelsnämnden 19 feb 2026",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/hasselby-vallingby-stadsdelsnamnd/mote-2026-02-19/agenda/yttrande-plangranskning-springbrunnen-1pdf?downloadMode=open"
+    }
+   ]
+  },
+  {
+   "title": "Översiktsplanen",
+   "text": "Vällingby centrum ska stärkas som centrum för flera stadsdelar, med bättre koppling till Grimsta över Bergslagsvägen.",
+   "status": "Långsiktig inriktning.",
+   "sources": [
+    {
+     "title": "Översiktsplan: lokala utvecklingsmöjligheter Hässelby-Vällingby",
+     "url": "https://vaxer.stockholm/tema/oversiktsplan-for-stockholm/lokala-utvecklingsmojligheter/hasselby-vallingby/"
+    }
+   ]
+  },
+  {
+   "title": "Trygghet i centrum",
+   "text": "Kartläggning och åtgärdsplan för centrumet samt upprustning av en eftersatt trappa för 1,3 mnkr.",
+   "status": "Pågår från 2026. Utfallet är inte belagt.",
+   "sources": [
+    {
+     "title": "Lägesbild 2025, stadsdelsförvaltningen och lokalpolisområde Vällingby",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/hasselby-vallingby-stadsdelsnamnd/mote-2025-12-18/agenda/6-lagesbild-2025-samverkansoverenskommelse-mellan-hasselby-vallingby-sdf-och-lokalpolisomrade-vallingbypdf?downloadMode=open"
+    },
+    {
+     "title": "Bedömning av trygghetsinvesteringar 2026, kommunstyrelsens ekonomi- och trygghetsutskott",
+     "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/kommunstyrelsens-ekonomi-och-trygghetsutskott/mote-2026-02-18/agenda/bilaga-sammanstallning-av-bedomningar-avseende-ansokningar-om-trygghetsinvesteringar-vp-2026pdf?downloadMode=open"
+    }
+   ]
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Bromma Blocks",
+   "km": 4.6,
+   "pull": "Bilen: över 2 000 platser, 3 timmar fritt och allt under tak. Ca 7 miljoner besök och 2,2 mdr kr (2018).",
+   "source": {
+    "title": "Vill skapa Stockholms mest trivsamma handelsplats, Lokalnytt 31 jan 2018",
+    "url": "https://www.lokalnytt.se/artiklar/2722/vill-skapa-stockholms-mest-trivsamma-handelsplats"
+   }
+  },
+  {
+   "name": "Kista Galleria",
+   "km": 6,
+   "pull": "Mat och nöje med ca 30 matställen, bio och O'Learys. 15,7 miljoner besök 2025. Bara ca 15 % kommer med bil, 44 % kollektivt och 41 % till fots eller cykel (uppskattat).",
+   "source": {
+    "title": "Kista Galleria Asset Tour, Citycon juni 2026",
+    "url": "https://citycon.com/sites/default/files/material/Kista%20Galleria%20-%20Asset%20Tour%20(1).pdf"
+   }
+  },
+  {
+   "name": "Stockholm Quality Outlet, Barkarby",
+   "km": 6,
+   "pull": "Pris och varumärken: 70 butiker, fjärde rekordåret i rad 2025. Tunnelbanan till Barkarby väntas i december 2028 enligt barkarby.se.",
+   "source": {
+    "title": "Pressmeddelande SQO: nytt rekordår 2025",
+    "url": "https://qualityoutlet.com/wp-content/uploads/2026/01/Pressmeddelande-2025-01-09-2025-nytt-rekordar-for-SQO.pdf"
+   }
+  },
+  {
+   "name": "Westfield Mall of Scandinavia",
+   "km": 7.5,
+   "pull": "Störst utbud: över 200 hyresgäster på 100 000 kvm. Området uppges ha ca 14 miljoner besökare om året, med arena och pendeltåg intill.",
+   "source": {
+    "title": "Westfield Mall of Scandinavia, ACROSS Magazine",
+    "url": "https://www.across-magazine.com/place-of-the-week-westfield-mall-of-scandinavia/"
+   }
+  }
+ ],
+ "voices": [
+  {
+   "text": "Boende nära Ångermannagatan vill behålla grönområdet och är kritiska till trafik och parkering. En person tyckte tvärtom att det borde byggas fler bostäder.",
+   "source": {
+    "title": "Detaljplan för Firman 1, kommunfullmäktige 16 juni 2025",
+    "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/kommunfullmaktige/mote-2025-06-16/agenda/r2-utl-detaljplan-for-firman-1-och-del-av-grimsta-12-i-stadsdelen-racksta-117-bostaderpdf?downloadMode=open"
+   }
+  },
+  {
+   "text": "Äldre är mest oroliga i stadsdelens enkät, och kvinnor är oroligare än män.",
+   "source": {
+    "title": "Lägesbild 2025, stadsdelsförvaltningen och lokalpolisområde Vällingby",
+    "url": "https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/hasselby-vallingby-stadsdelsnamnd/mote-2025-12-18/agenda/6-lagesbild-2025-samverkansoverenskommelse-mellan-hasselby-vallingby-sdf-och-lokalpolisomrade-vallingbypdf?downloadMode=open"
+   }
+  },
+  {
+   "text": "En trygghetsvandring från centrumet i februari 2025 gav ca 40 punkter, mest klotter och trasig belysning. Tre månader senare var 13 åtgärdade och 19 kvar.",
+   "source": {
+    "title": "På gång i Hässelby-Vällingby (trygghet), Stockholms stad",
+    "url": "https://start.stockholm/om-stockholms-stad/stockholmarnas-fokus/trygghet/trygghetsarbetet-i-din-stadsdel/hasselby-vallingby/"
+   }
+  },
+  {
+   "text": "Klädkedjan Cubus lämnade efter att butiken gått dåligt under lång tid.",
+   "source": {
+    "title": "Cubus stänger fler butiker, Dagens Handel",
+    "url": "https://www.dagenshandel.se/article/view/1141309/cubus_stanger_fler_butiker_vallingby_centrum_nasta"
+   }
+  },
+  {
+   "text": "Ägaren vill göra centrumet till ett komplett vardagsnav under större delen av dygnet och räknar med nära 200 000 personer i upptagningsområdet.",
+   "source": {
+    "title": "Nya avtal för Nrep i Vällingby centrum, Lokalnytt 2024",
+    "url": "https://www.lokalnytt.se/artiklar/3879/nya-avtal-for-nrep-i-vallingby-centrum"
+   }
+  },
+  {
+   "text": "Lokala företagare var före ombyggnaden kritiska till att den blev för stor och dyr.",
+   "source": {
+    "title": "Kihlberg: Vällingby och kulturarvet (2012)",
+    "url": "https://www.diva-portal.org/smash/get/diva2:516436/FULLTEXT01.pdf"
+   }
+  }
+ ],
+ "gaps": [
+  "Uppmätta besök i dag: bara ägarens odaterade \"över 7 miljoner\", utan metod, timfördelning eller unika besökare.",
+  "Omsättning efter 2016 och hyresnivåer i centrumet.",
+  "Aktuell vakans i butikslokaler. Siffror finns hos Mitt i, men sidan släpper inte in automatisk läsning och uppgiften är därför inte använd.",
+  "Påstigande i tunnelbanan efter 2022, och påstigande på bussarna över huvud taget.",
+  "Hur dagens besökare reser, hur länge de stannar och var de bor. Enda lokala studien är från 1957.",
+  "Besökssiffror för biblioteket, biografen och gymmen.",
+  "Garagens beläggning i dag, per timme och plan.",
+  "Nytt öppningsdatum för sim- och idrottshallen, och hur många av dess besökare som också handlade i centrumet.",
+  "Byggstart för Firman 1 och aktuell inflyttning i Vällingby parkstad.",
+  "En färsk undersökning av vad boende saknar i just centrumet. Rösterna här kommer från planärenden, trygghetsarbete och företag.",
+  "Besöksschemat per timme är från pandemin (2020-2021) och har bara tre nivåer.",
+  "Konkurrenternas avstånd är fågelvägen, beräknade från OpenStreetMap-koordinater. Restider är inte belagda."
+ ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Citywerk</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%23191a1e' stroke='%23ffb32e' stroke-width='3'/><path d='M16 16V6' stroke='%23ffb32e' stroke-width='3'/></svg>">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 16V6"/></svg>CITYWERK</div>
+    <form id="place" class="place"><input id="place-name" list="places" autocomplete="off" spellcheck="false" aria-label="Stadsdel" title="Skriv en stadsdel och tryck Enter"><datalist id="places"></datalist></form>
+    <button id="add-btn" class="btn accent" title="Ny modul (Tab)">+ Modul</button>
+    <div class="transport">
+      <button id="play" class="btn play" title="Kör dygnet (mellanslag)" aria-label="Spela">▶</button>
+      <div class="lcd" title="Klockan i stadsdelen"><span id="lcd-time">08:00</span></div>
+      <div class="seg" id="days" role="radiogroup" aria-label="Dag"></div>
+      <select id="speed" class="sel" title="Hur fort tiden går" aria-label="Hastighet"><option value="1">1 min/s</option><option value="4" selected>4 min/s</option><option value="12">12 min/s</option><option value="40">40 min/s</option></select>
+      <select id="month" class="sel" aria-label="Månad" title="Årstid: solen, temperaturen och träden följer med"></select>
+      <select id="weather" class="sel" aria-label="Väder"></select>
+    </div>
+    <div class="spacer"></div>
+    <nav class="seg tabs" id="tabs"><button data-tab="patch">Patch</button><button data-tab="discover">Upptäck</button><button data-tab="years">Tio år</button><button data-tab="dossier">Platsen</button><button data-tab="chat">✦ AI</button></nav>
+    <button id="undo" class="btn icon" title="Ångra (⌘Z)" aria-label="Ångra">↶</button><button id="redo" class="btn icon" title="Gör om (⇧⌘Z)" aria-label="Gör om">↷</button>
+    <button id="save" class="btn" title="Ladda ner patchen">Spara</button><button id="open" class="btn" title="Öppna en patch">Öppna</button><input id="open-file" type="file" accept=".json,application/json" hidden>
+  </header>
+  <main>
+    <canvas id="city" tabindex="0" aria-label="Stadsdelen i 3D"></canvas><canvas id="names"></canvas>
+    <aside id="meters" class="meters" aria-label="Mätare"></aside>
+    <aside id="panel" class="panel hidden"><div id="panel-body" class="panel-body"></div></aside>
+    <div id="tip" class="tip hidden"></div>
+    <section id="scope" class="scope"><canvas id="pulse"></canvas></section>
+    <section id="rack" class="rack">
+      <div class="rack-head"><button id="rack-fold" class="btn small" title="Fäll ihop racket (R)">Rack</button><div id="chips" class="chips"></div><span class="spacer"></span><input id="rack-find" class="find" type="search" placeholder="Sök modul" aria-label="Sök modul"></div>
+      <div id="rail" class="rail"><div id="mods" class="mods"></div><svg id="wires" class="wires"></svg></div>
+    </section>
+    <div id="menu" class="menu hidden"></div>
+    <div id="boot" class="boot"><div class="boot-in"><svg class="boot-knob" viewBox="0 0 200 200"><g id="boot-ticks"></g><circle cx="100" cy="100" r="58"/><path id="boot-hand" d="M100 100V50"/></svg><p id="boot-text">Hämtar stadsdelen</p></div></div>
+    <div id="credit" class="credit">Karta © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

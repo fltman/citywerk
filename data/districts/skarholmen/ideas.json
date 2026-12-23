@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Loppisen kommer hem",
+  "why": "Garaget byggdes för 4 000 bilar som aldrig kom, och en del av det var länge loppmarknad innan den flyttade till Vårberg. En ny marknad med fixarverkstad i parkeringen återanvänder platsens egen historia och kan dra vidare folk från Myrorna. Vilken parkering på kartan som är rätt garage behöver kontrolleras.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "marknad-1nbyn0",
+     "kind": "marknad",
+     "name": "Garageloppisen",
+     "x": -147,
+     "y": -159,
+     "node": 2308,
+     "house": -1,
+     "hours": [
+      [
+       10,
+       18
+      ],
+      [
+       10,
+       18
+      ],
+      [
+       10,
+       18
+      ],
+      [
+       10,
+       18
+      ]
+     ]
+    },
+    {
+     "id": "verkstad-1nbyq1",
+     "kind": "verkstad",
+     "name": "Laga på plan 2",
+     "x": -147,
+     "y": -159,
+     "node": 2308,
+     "house": -1,
+     "hours": [
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1nbys2",
+     "a": "myrorna",
+     "ap": "ut",
+     "b": "marknad-1nbyn0",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-1nbyt3",
+     "a": "marknad-1nbyn0",
+     "ap": "ut",
+     "b": "verkstad-1nbyq1",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Skärholmsgången till fots",
+  "why": "Gatan vid polishuset har förlorat sina bilkunder, och polisen vill inte ha fasta besöksplatser där. Sittplatser och paketutlämning ger resenärer från tunnelbanan ett skäl att gå in på gatan, utan att fler bilar står i vägen för utryckningar.",
+  "patch": {
+   "set": {},
+   "add": [
+    {
+     "id": "paket-1nbyt4",
+     "kind": "paket",
+     "name": "Gångens paketlucka",
+     "x": -111,
+     "y": -16,
+     "node": 218,
+     "house": 14,
+     "hours": [
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ],
+      [
+       10,
+       20
+      ]
+     ]
+    },
+    {
+     "id": "sittplats-1nbyu5",
+     "kind": "sittplats",
+     "name": "Bänkarna på Skärholmsgången",
+     "x": -111,
+     "y": -16,
+     "node": 218,
+     "house": -1,
+     "hours": [
+      [
+       8,
+       21
+      ],
+      [
+       8,
+       21
+      ],
+      [
+       8,
+       21
+      ],
+      [
+       8,
+       21
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1nbyv6",
+     "a": "skarholmen-centrum",
+     "ap": "ut",
+     "b": "paket-1nbyt4",
+     "bp": "in",
+     "amt": 1
+    },
+    {
+     "id": "k-1nbyv7",
+     "a": "paket-1nbyt4",
+     "ap": "ut",
+     "b": "symba-afro-skandinavien",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ },
+ {
+  "title": "Riv Skärholmen – kvällsscenen",
+  "why": "1968 krävde Dagens Nyheter att centrumet skulle rivas, bland annat för att affärerna var stängda och ingen hade något där att göra. En öppen scen med just det namnet svarar på kritiken där den uppstod, och håller matställena igång på kvällen, när 34 procent känner sig otrygga.",
+  "patch": {
+   "set": {
+    "shamali": {
+     "hours": [
+      [
+       11,
+       21
+      ],
+      [
+       9,
+       23
+      ],
+      [
+       9,
+       23
+      ],
+      [
+       12,
+       21
+      ]
+     ]
+    }
+   },
+   "add": [
+    {
+     "id": "scen-1nbyw8",
+     "kind": "scen",
+     "name": "Riv Skärholmen",
+     "x": 47,
+     "y": -37,
+     "node": 442,
+     "house": -1,
+     "hours": [
+      [
+       17,
+       22
+      ],
+      [
+       17,
+       22
+      ],
+      [
+       17,
+       22
+      ],
+      [
+       17,
+       22
+      ]
+     ]
+    }
+   ],
+   "cables": [
+    {
+     "id": "k-1nbyx9",
+     "a": "scen-1nbyw8",
+     "ap": "oppet",
+     "b": "la-casa-damasco",
+     "bp": "tid",
+     "amt": 1
+    },
+    {
+     "id": "k-1nbyya",
+     "a": "stockholms-stadsteater-s",
+     "ap": "ut",
+     "b": "scen-1nbyw8",
+     "bp": "in",
+     "amt": 1
+    }
+   ],
+   "world": {}
+  }
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "residents": 8900,
+ "ages": {
+  "unga": 0.16,
+  "vuxna": 0.3,
+  "familjer": 0.4,
+  "seniorer": 0.14
+ },
+ "workers": 3000,
+ "outside": 291000,
+ "arrive": {
+  "station": 0.43,
+  "buss": 0.17,
+  "bil": 0.4
+ },
+ "visitors": 38000,
+ "stops": 2.2,
+ "fee": 0,
+ "commute": 0.5,
+ "modules": {},
+ "why": {
+  "residents": {
+   "kind": "härlett",
+   "text": "6 873 invånare 16–79 år i stadsdelen, uppräknat med stadsdelsområdets andel i samma ålder, 77,1 procent. Stadsdelens gräns används i stället för 850-meterscirkeln.",
+   "facts": [
+    "bef-stadsdel-16-79",
+    "bef-stadsdel-total",
+    "bef-sdo-2024"
+   ]
+  },
+  "ages": {
+   "kind": "antaget",
+   "text": "Unga och seniorer är räknade ur stadsdelsområdets åldersklasser 2024, med jämn fördelning inom klasserna. Barn under 13 år, cirka 15 procent, räknas till familjer. Att knappt hälften av de vuxna lever med barn är ett antagande.",
+   "facts": [
+    "bef-sdo-2024",
+    "andel-65plus"
+   ]
+  },
+  "workers": {
+   "kind": "antaget",
+   "text": "Ingen källa. Grovt räknat en anställd per 50 m² handel och en per 25 m² övrig yta, plus påslag för polis, skolor och kommunal service. Bör ersättas först.",
+   "facts": [
+    "yta-total"
+   ]
+  },
+  "outside": {
+   "kind": "härlett",
+   "text": "Uppgivet upptagningsområde på 300 000 minus 8 900 närboende. Grunduppgiften är påstådd, från 2016, och sannolikt generös.",
+   "facts": [
+    "upptagning",
+    "bef-stadsdel-total"
+   ]
+  },
+  "arrive": {
+   "kind": "antaget",
+   "text": "Bilandelen 40 procent saknar källa. Resten är delad ungefär 71/29 mellan tunnelbana och buss efter påstigandet, som även omfattar pendlare och byten.",
+   "facts": [
+    "tbana-2022",
+    "resande-bytespunkt-2024",
+    "buss-harledd"
+   ]
+  },
+  "visitors": {
+   "kind": "härlett",
+   "text": "14 miljoner besök per år delat med 365. Snitt över alla dagar, från 2015, och troligen passager snarare än unika personer. Använd som storleksordning.",
+   "facts": [
+    "besok-ar",
+    "besok-dag"
+   ]
+  },
+  "stops": {
+   "kind": "antaget",
+   "text": "Mallens standardvärde är kvar. Ingen källa för antal stopp per besök hittades.",
+   "facts": []
+  },
+  "fee": {
+   "kind": "härlett",
+   "text": "Satt till 0 eftersom de första tre timmarna är fria, vilket antas täcka de flesta besök. För längre besök gäller 11 kr per timme.",
+   "facts": [
+    "p-fri",
+    "p-avgift"
+   ]
+  },
+  "commute": {
+   "kind": "antaget",
+   "text": "Mallens standardvärde är kvar. Ingen källa för pendlingsandelen hittades.",
+   "facts": []
+  }
+ }
+}
